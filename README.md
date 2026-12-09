@@ -70,15 +70,13 @@ Starting from the conceptual model in the research proposal (RP), we narrow from
 
 ```mermaid
 flowchart TB
-    A["KOSIS<br/>Ag stats"] --> A2["X<br/>Measure"]
-    B["KIPRIS<br/>Patents"] --> B2["Y<br/>LLM tags"]
-    C["Policy<br/>→ NTIS"] --> C2["M<br/>LLM tags"]
-    A2 & B2 & C2 --> D["Panel<br/>c × k × t"]
-    D --> E["Models<br/>FE · PPML"]
-    E --> F["R&D<br/>priorities"]
+    A["Agricultural<br/>statistics<br/>(KOSIS)"] --> A2["Quantify<br/>factor<br/>constraints<br/>(X)"]
+    B["Patents<br/>abstracts ·<br/>claims<br/>(KIPRIS)"] --> B2["Classify by<br/>technology<br/>purpose<br/>(Y)"]
+    C["R&D policy →<br/>projects ·<br/>budgets<br/>(NTIS)"] --> C2["Classify by<br/>technology<br/>purpose<br/>(M)"]
+    A2 & B2 & C2 --> D["Korea panel<br/>commodity ×<br/>tech purpose<br/>× year"]
+    D --> E["Econometric<br/>analysis<br/>panel ·<br/>heterogeneity<br/>· moderation"]
+    E --> F["Policy<br/>direction ·<br/>R&D<br/>priorities"]
 ```
-
-c = commodity, k = technology purpose, t = year · LLM tags = LLM-based classification by commodity and technology purpose · FE = fixed effects · PPML = Poisson pseudo-maximum likelihood
 
 ### Expected contributions (brief)
 
