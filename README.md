@@ -14,28 +14,30 @@ This study focuses on **Korea** and empirically examines:
 
 1. How changes in agricultural **factor constraints** (labor, land, capital) affect the **direction of technological innovation**
 2. How that relationship varies across **commodities and technology purposes** within Korea
-3. Whether **government agricultural R&D investment**, measured from **NTIS** projects, **strengthens (moderates)** that relationship
+3. Whether **government agricultural R&D policy**, as implemented through funded projects recorded in **NTIS**, **strengthens (moderates)** that relationship
 
-The key distinction is classifying patents and NTIS R&D projects under a **common commodity × technology-purpose taxonomy**, to test whether public investment actually steers innovation in ways aligned with structural change. Technology purpose follows the factor-saving direction of induced innovation (labor-saving, land-saving, capital-saving).
+R&D policy is set first and then carried out as funded research projects; NTIS records those projects and their budgets, so we observe policy through its project-level implementation. The key distinction is classifying patents and NTIS projects under a **common commodity × technology-purpose taxonomy**, to test whether policy actually steers innovation in ways aligned with structural change. Technology purpose follows the factor-saving direction of induced innovation (labor-saving, land-saving, capital-saving).
 
 ### Research model
 
 ```mermaid
 flowchart LR
-    X["<b>X · Structural change in agriculture</b><br/>Labor decline · wage increase<br/>Land · capital constraints"]
-    J(("×"))
-    Y["<b>Y · Direction of technological innovation</b><br/>Labor-saving technology<br/>Land- · capital-saving technology"]
-    M["<b>M · Government R&D (NTIS)</b><br/>Investment by technology purpose"]
-
-    X --- J --> Y
-    M -. moderation .-> J
+    P["R&D<br/>policy"] --> N["NTIS<br/>projects"]
+    X["X<br/>Constraints"] --- J(("×")) --> Y["Y<br/>Innovation"]
+    N -. M .-> J
 ```
+
+| Symbol | Meaning | Measure | Source |
+|--------|---------|---------|--------|
+| X | Structural change in agriculture (factor constraints) | Labor (L), land (A), capital (K) scarcity and prices by commodity | KOSIS |
+| Y | Direction of technological innovation | Patents by technology purpose: labor-, land-, capital-saving | KIPRIS |
+| M | Government R&D policy, implemented as funded projects | Project funding by commodity and technology purpose | NTIS |
 
 $$
 Y_{it} = \alpha + \beta_1 X_{it} + \beta_2 M_{it} + \beta_3 (X_{it} \times M_{it}) + \gamma Z_{it} + \mu_i + \lambda_t + \varepsilon_{it}
 $$
 
-$\beta_3$ captures whether government R&D amplifies the innovation response to factor constraints. Here $i$ indexes commodity × technology-purpose cells and $t$ indexes years.
+$\beta_3$ captures whether R&D policy, as realized in NTIS project funding, amplifies the innovation response to factor constraints. Here $i$ indexes commodity × technology-purpose cells and $t$ indexes years.
 
 ### Research questions
 
@@ -43,7 +45,7 @@ $\beta_3$ captures whether government R&D amplifies the innovation response to f
 |----|----------|
 | RQ1 | How do changes in factor constraints affect the direction of technological innovation? |
 | RQ2 | How do those responses differ across commodities and technology purposes within Korea? |
-| RQ3 | Does government agricultural R&D investment (NTIS) strengthen those responses? |
+| RQ3 | Does government agricultural R&D policy, as implemented through NTIS projects, strengthen those responses? |
 
 ---
 
@@ -56,7 +58,7 @@ Starting from the conceptual model in the research proposal (RP), we narrow from
 2. **Organize prior literature** (`literature/`)  
    Summarize induced-innovation and patent-based empirics; fold distinctions and limits into the paper background.
 3. **Build data** (`data/`)  
-   Collect and align Korean factor-constraint statistics (Statistics Korea / KOSIS), patents (KIPRIS), and government R&D policies and projects (NTIS).
+   Collect and align Korean factor-constraint statistics (Statistics Korea / KOSIS), patents (KIPRIS), and government R&D policy as implemented in funded projects (NTIS).
 4. **Quantify technology purpose** (`analysis/`)  
    Use LLMs to classify patents and NTIS projects by commodity and technology purpose.
 5. **Empirical analysis**  
@@ -68,17 +70,19 @@ Starting from the conceptual model in the research proposal (RP), we narrow from
 
 ```mermaid
 flowchart TB
-    A["Agricultural statistics<br/>(KOSIS)"] --> A2["Quantify factor constraints · X"]
-    B["Patents<br/>(KIPRIS)"] --> B2["Classify by technology purpose · Y"]
-    C["Government R&D<br/>(NTIS)"] --> C2["Classify by technology purpose · M"]
-    A2 & B2 & C2 --> D["Korea panel: commodity × technology purpose × year"]
-    D --> E["Econometric analysis<br/>panel · heterogeneity · moderation"]
-    E --> F["Policy direction and R&D investment priorities"]
+    A["KOSIS<br/>Ag stats"] --> A2["X<br/>Measure"]
+    B["KIPRIS<br/>Patents"] --> B2["Y<br/>LLM tags"]
+    C["Policy<br/>→ NTIS"] --> C2["M<br/>LLM tags"]
+    A2 & B2 & C2 --> D["Panel<br/>c × k × t"]
+    D --> E["Models<br/>FE · PPML"]
+    E --> F["R&D<br/>priorities"]
 ```
+
+c = commodity, k = technology purpose, t = year · LLM tags = LLM-based classification by commodity and technology purpose · FE = fixed effects · PPML = Poisson pseudo-maximum likelihood
 
 ### Expected contributions (brief)
 
-- **Theory:** empirical test of induced innovation plus the moderating role of government R&D
+- **Theory:** empirical test of induced innovation plus the moderating role of government R&D policy
 - **Methods:** LLM-based purpose classification of patents and NTIS projects
 - **Policy:** evidence for Korean agricultural R&D priorities aligned with structural change
 
