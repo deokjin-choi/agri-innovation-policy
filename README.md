@@ -2,10 +2,7 @@
 
 **Structural Changes in Agriculture and the Direction of Technological Innovation: The Moderating Role of Government R&D Policy**
 
-Collaborative research repository for the paper draft, literature, meetings, data, and analysis.  
-[Advisor](https://www.linkedin.com/in/sang-min-park-%EB%B0%95%EC%83%81%EB%AF%BC-34008785/)
-
-Research proposal: [references/agricultural_innovation_RP_final.md](references/agricultural_innovation_RP_final.md)
+Collaborative research repository for the paper draft, literature, meetings, data, and analysis, with [Advisor](https://www.linkedin.com/in/sang-min-park-%EB%B0%95%EC%83%81%EB%AF%BC-34008785/).
 
 ---
 
