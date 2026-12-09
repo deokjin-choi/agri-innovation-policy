@@ -1,0 +1,33 @@
+.DS_Store
+*.tmp
+*.swp
+~$*
+
+# 바이너리 문서 (내용은 md로 관리)
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.odt
+*.ods
+*.odp
+*.hwp
+*.hwpx
+
+# 대용량·민감 데이터 (메타는 data/README.md에)
+data/raw/
+data/private/
+*.csv
+!data/**/*.md
+
+# 노트북 체크포인트
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.egg-info/
