@@ -1,0 +1,29 @@
+year,metric,value,unit,scope,source,notes
+2019,gov_rd_amount_std_research_field_agri,12814,억원,과학기술표준분류 연구분야=농림수산식품,KISTEP 2023 조사분석 통계표 시트1-8,인문사회 등 제외 여부는 표 주석 확인. 과제수 미제시.
+2020,gov_rd_amount_std_research_field_agri,13743,억원,연구분야=농림수산식품,KISTEP 2023 조사분석 1-8,
+2021,gov_rd_amount_std_research_field_agri,15851,억원,연구분야=농림수산식품,KISTEP 2023 조사분석 1-8,
+2022,gov_rd_amount_std_research_field_agri,16867,억원,연구분야=농림수산식품,KISTEP 2023 조사분석 1-8,
+2023,gov_rd_amount_std_research_field_agri,17146,억원,연구분야=농림수산식품,KISTEP 2023 조사분석 1-8,전년대비 +279억(+1.7%).
+2019,gov_rd_amount_app_field_agri_forestry_fishery,10446,억원,적용분야=농업 임업 및 어업,KISTEP 2023 조사분석 1-11,산업분야 소계 내 항목. 식품제조(음식료품)와 별도 행.
+2020,gov_rd_amount_app_field_agri_forestry_fishery,11043,억원,적용분야=농업 임업 및 어업,KISTEP 2023 조사분석 1-11,
+2021,gov_rd_amount_app_field_agri_forestry_fishery,12354,억원,적용분야=농업 임업 및 어업,KISTEP 2023 조사분석 1-11,
+2022,gov_rd_amount_app_field_agri_forestry_fishery,12920,억원,적용분야=농업 임업 및 어업,KISTEP 2023 조사분석 1-11,
+2023,gov_rd_amount_app_field_agri_forestry_fishery,13783,억원,적용분야=농업 임업 및 어업,KISTEP 2023 조사분석 1-11,
+2022,project_count_MAFRA,1624,건,부처=농림축산식품부 세부과제,KISTEP 2023 조사분석 1-2,집행액 2662억원.
+2022,gov_rd_exec_amount_MAFRA,2662,억원,부처=농림축산식품부,KISTEP 2023 조사분석 1-2,예산현황분석의 '예산'과 구분(집행).
+2023,project_count_MAFRA,1347,건,부처=농림축산식품부,KISTEP 2023 조사분석 1-2,
+2023,gov_rd_exec_amount_MAFRA,2535,억원,부처=농림축산식품부,KISTEP 2023 조사분석 1-2,
+2022,project_count_RDA,4676,건,부처=농촌진흥청,KISTEP 2023 조사분석 1-2,2023년 1567건으로 급감 — 세부과제 집계방식·사업구조 변화 가능. 검증 필요.
+2022,gov_rd_exec_amount_RDA,8124,억원,부처=농촌진흥청,KISTEP 2023 조사분석 1-2,
+2023,project_count_RDA,1567,건,부처=농촌진흥청,KISTEP 2023 조사분석 1-2,집행액은 8777억으로 증가·과제수는 감소.
+2023,gov_rd_exec_amount_RDA,8777,억원,부처=농촌진흥청,KISTEP 2023 조사분석 1-2,
+2022,gov_rd_budget_MAFRA,2902,억원,부처=농림축산식품부 예산,KISTEP 2023 정부연구개발예산 현황분석,예산≠집행.
+2023,gov_rd_budget_MAFRA,2779,억원,부처=농림축산식품부 예산,KISTEP 2023·2024 예산현황분석,
+2024,gov_rd_budget_MAFRA,2159,억원,부처=농림축산식품부 예산,KISTEP 2024 예산현황분석,전년대비 -22.3%.
+2022,gov_rd_budget_RDA,8533,억원,부처=농촌진흥청 예산,KISTEP 2023 예산현황분석,
+2023,gov_rd_budget_RDA,9022,억원,부처=농촌진흥청 예산,KISTEP 2023·2024 예산현황분석,
+2024,gov_rd_budget_RDA,7260,억원,부처=농촌진흥청 예산,KISTEP 2024 예산현황분석,전년대비 -19.5%.
+2022,national_project_count,76052,건,전체 세부과제,KISTEP 2023 조사분석 1-2,
+2023,national_project_count,71804,건,전체 세부과제,KISTEP 2023 조사분석 1-2 / PACST 결과안,
+2024,keyword_hit_mechanization,59,건,NTIS 검색어 '농업 기계화'+과제연도2024,NTIS 웹 UI 2026-12-09 재현,연구자 보고 59건과 일치. 모집단 정의용 아님(키워드 편향).
+2024,ntis_project_count_MAFRA_RDA,,,"",,"[미확인] 로그인 없이 전체 부처 과제수 전수 미확보. 파일럿은 키워드 '농업'+부처 필터 각 100건 샘플."
