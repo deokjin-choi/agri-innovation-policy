@@ -1,0 +1,3358 @@
+{
+  "created_at": "2026-12-14T08:40:23Z",
+  "files": {
+    "20261214-163547166|2024년SCI(E)논문.xlsx|cc49bdae|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "5c4709b0c37831cb96e3befbda29fb2a345e82be31ceb7871d4d2b3e093f116e",
+      "rows_written": 70265,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:45:52Z",
+      "type_counts_first_rows": {},
+      "dataset": "publications",
+      "file_year": "2024",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2024년공동위탁정보.xlsx|c127391d|공동위탁정보": {
+      "status": "ok",
+      "sha256": "7a838e8337cafe56414508212525672d4a6ba49a722ddad8cffb85a137cd2820",
+      "rows_written": 41929,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:45:53Z",
+      "type_counts_first_rows": {},
+      "dataset": "participants",
+      "file_year": "2024",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2024년국내(외)특허.xlsx|5662d434|국내(외)특허": {
+      "status": "ok",
+      "sha256": "5f1ac04333f27614096d009d9f7da3525a19986ccbf5667d8512f2f8c0ffb52c",
+      "rows_written": 95678,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:45:54Z",
+      "type_counts_first_rows": {},
+      "dataset": "patents",
+      "file_year": "2024",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2024년기술료.xlsx|54575cb3|기술료": {
+      "status": "ok",
+      "sha256": "5276efbb50247a74b864e4c37cdd03a552cb0e7f347ec8d1d3afc65246fd9d5e",
+      "rows_written": 10037,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:45:54Z",
+      "type_counts_first_rows": {},
+      "dataset": "technology_fees",
+      "file_year": "2024",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2024년사업과제정보.xlsx|a8505a0e|사업과제정보": {
+      "status": "ok",
+      "sha256": "fc2827b0ab114bbcba826e31f60d4d2a40911599b39b4dbeeb0f11c830bc940d",
+      "rows_written": 60696,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:02Z",
+      "type_counts_first_rows": {},
+      "dataset": "projects",
+      "file_year": "2024",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2024년사업화.xlsx|bf724c76|사업화": {
+      "status": "ok",
+      "sha256": "cb97c801b1e4d90a3c996affe2a8b5ccc65121789a6264bff602212aa1bda13b",
+      "rows_written": 26951,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "commercialization",
+      "file_year": "2024",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|생물자원": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 5295,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|생명정보": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 38091,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|신품종": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 75,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|화합물": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 14490,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|소프트웨어": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 4085,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|연구보고서": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 10653,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|기술요약정보": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 2351,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|연구시설장비": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 1669,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2024년연구개발성과물.xlsx|c0f36b35|표준": {
+      "status": "ok",
+      "sha256": "bb40a5cc70bc60a8dc1ccc0b8d38f918296c615988a45ae577e6ae62b9bb10f6",
+      "rows_written": 1237,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2024",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2024년연수지원.xlsx|c5a68366|연수지원": {
+      "status": "ok",
+      "sha256": "4aede83e9284cdd52b1938a7030bf07f5189f34db855425d7f10a3fbd77df0cd",
+      "rows_written": 1497,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "human_resources",
+      "file_year": "2024",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2024년인력양성.xlsx|2d7e88e3|인력양성": {
+      "status": "ok",
+      "sha256": "c84e6d2bd9c586e94dcda1bb288afc8c25729b3946a6fcfc0e1c741b901409ec",
+      "rows_written": 2882,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2024/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {},
+      "dataset": "human_resources",
+      "file_year": "2024",
+      "sheet": "인력양성"
+    },
+    "20261214-161240767|2001년사업과제정보.xlsx|ae58230b|사업과제정보": {
+      "status": "ok",
+      "sha256": "5540a56b133ffda9311f7a2dc986adf9aa7348899ec40246381b2972d89482e0",
+      "rows_written": 21674,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2001/data.parquet",
+      "finished_at": "2026-12-14T08:41:50Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2001",
+      "sheet": "사업과제정보"
+    },
+    "20261214-161240767|2002년사업과제정보.xlsx|c9781ac5|사업과제정보": {
+      "status": "ok",
+      "sha256": "35ecb56e99c57d3136a0c435b2474a9768a6b85d273b4ce06a99579b436c4b5b",
+      "rows_written": 23116,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2002/data.parquet",
+      "finished_at": "2026-12-14T08:41:53Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2002",
+      "sheet": "사업과제정보"
+    },
+    "20261214-161240767|2003년사업과제정보.xlsx|c12d2e18|사업과제정보": {
+      "status": "ok",
+      "sha256": "bf60d8d818c4775c323b5a27fbf8b52fdcd6b9336eea7f3fd6c2bc4009677597",
+      "rows_written": 25916,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2003/data.parquet",
+      "finished_at": "2026-12-14T08:41:56Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2003",
+      "sheet": "사업과제정보"
+    },
+    "20261214-161240767|2004년사업과제정보.xlsx|6ebc755a|사업과제정보": {
+      "status": "ok",
+      "sha256": "a0e607e4a4c05c6e9d6d2eafdb64b54fc47b255d22a6882e724c72d64e9df148",
+      "rows_written": 26599,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2004/data.parquet",
+      "finished_at": "2026-12-14T08:41:59Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2004",
+      "sheet": "사업과제정보"
+    },
+    "20261214-161240767|2005년사업과제정보.xlsx|1809f180|사업과제정보": {
+      "status": "ok",
+      "sha256": "bc8d1699b2b77582a60aefda4bddd1cb1f155d900f94849f2f761ea83792d892",
+      "rows_written": 30568,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2005/data.parquet",
+      "finished_at": "2026-12-14T08:42:04Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2005",
+      "sheet": "사업과제정보"
+    },
+    "20261214-161240767|2006년사업과제정보.xlsx|56b3a25b|사업과제정보": {
+      "status": "ok",
+      "sha256": "ff56fe52de74d3a6ce7c6349c2e46c72561d9c06251e6623c88362324d4d08aa",
+      "rows_written": 32114,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2006/data.parquet",
+      "finished_at": "2026-12-14T08:42:08Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2006",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2007년SCI(E)논문.xlsx|7ada4940|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "bcec722102bcb1ffdb0eeee9bf4d3505e9abb4a3026e4861e547ee35136b4a21",
+      "rows_written": 35720,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2007/data.parquet",
+      "finished_at": "2026-12-14T08:42:08Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2007",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-163547166|2007년국내(외)특허.xlsx|eddd91eb|국내(외)특허": {
+      "status": "ok",
+      "sha256": "cc2b3faf8a295d07582794ac3c94a48961402cb3a7c051cd1d75bb4bee4427ea",
+      "rows_written": 31663,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2007/data.parquet",
+      "finished_at": "2026-12-14T08:42:09Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2007",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2007년사업과제정보.xlsx|b5e1d8a0|사업과제정보": {
+      "status": "ok",
+      "sha256": "b0fc3b1037ae752b2dfd7fd46d93e78823caa2c1cab0217db4151e065c1668e5",
+      "rows_written": 33225,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2007/data.parquet",
+      "finished_at": "2026-12-14T08:42:13Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2007",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2008년SCI(E)논문.xlsx|b402a054|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "307382804ead95e073ac5e5af2ce144c28c231cd19705f2ed0180fe4991e8505",
+      "rows_written": 42376,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2008/data.parquet",
+      "finished_at": "2026-12-14T08:42:14Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2008",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-163547166|2008년국내(외)특허.xlsx|3a920f05|국내(외)특허": {
+      "status": "ok",
+      "sha256": "8b158c9807fdffdd22473747fd9b17e6e16fee04b2611206dd36d0f703ca207f",
+      "rows_written": 29383,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2008/data.parquet",
+      "finished_at": "2026-12-14T08:42:15Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2008",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2008년사업과제정보.xlsx|52c3f5bd|사업과제정보": {
+      "status": "ok",
+      "sha256": "5ae2adb32067dd8e8f8a1255214309589c4184a27b12eb95c7b9f482b9641157",
+      "rows_written": 37545,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2008/data.parquet",
+      "finished_at": "2026-12-14T08:42:19Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2008",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2009년SCI(E)논문.xlsx|04185d6e|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "831e929ea7bc9f6e3d3e730788c5cab990de70c8069526678b5989cebe2bea0e",
+      "rows_written": 44165,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2009/data.parquet",
+      "finished_at": "2026-12-14T08:42:20Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2009",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-163547166|2009년국내(외)특허.xlsx|cb8bd848|국내(외)특허": {
+      "status": "ok",
+      "sha256": "7db4a76d06f34e4ae418c71816f5dae351829639e7192b1584fb25472a3ea969",
+      "rows_written": 27648,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2009/data.parquet",
+      "finished_at": "2026-12-14T08:42:20Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2009",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2009년사업과제정보.xlsx|7668d91c|사업과제정보": {
+      "status": "ok",
+      "sha256": "a4628048ae485ee0af7933f22b8f81e2f53857c5cc1e2f9ec65a330c84f3d935",
+      "rows_written": 39565,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2009/data.parquet",
+      "finished_at": "2026-12-14T08:42:25Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2009",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2010년SCI(E)논문.xlsx|023f1da5|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "2ab4dabfcf7582271e7be154bfe4c638db9c5c24f54f777172c3211c7a1dc16e",
+      "rows_written": 41420,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:26Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2010",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-163547166|2010년국내(외)특허.xlsx|e5053501|국내(외)특허": {
+      "status": "ok",
+      "sha256": "7db71a918d2e90376d3e1d4f08eaa40e291de3ffafa4b99714461b3014286902",
+      "rows_written": 30913,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:27Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2010",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2010년사업과제정보.xlsx|17c032f7|사업과제정보": {
+      "status": "ok",
+      "sha256": "2b8fe62f810f23afd7e617b83ab26e8f29296cd49f16acb59447453f1c6ebcc4",
+      "rows_written": 39254,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:32Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2010",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|생물자원": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 295823,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:34Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|생명정보": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 226274,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|신품종": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 5,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 598
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|화합물": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 15836,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|소프트웨어": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 1200,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|연구보고서": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 8208,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|기술요약정보": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 2281,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|연구시설장비": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 5536,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2010년연구개발성과물.xlsx|d3941619|표준": {
+      "status": "ok",
+      "sha256": "9d850d00e3b0953ab818d26372ccd4122050b3ffe06f2ed89780f7e6e6b677bf",
+      "rows_written": 210,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2010/data.parquet",
+      "finished_at": "2026-12-14T08:42:36Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2010",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2011년SCI(E)논문.xlsx|58bffbf7|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "1a105a8c16207d12d6957713342d17f3f9bc8e85b55e072501ca125ea1fafa6d",
+      "rows_written": 46267,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:37Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2011",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-163547166|2011년국내(외)특허.xlsx|3e770191|국내(외)특허": {
+      "status": "ok",
+      "sha256": "7df7e03c99ebea951129c32f22ba830b4c0755e4fae3c7dc3301814e062a3f80",
+      "rows_written": 38925,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:38Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2011",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2011년사업과제정보.xlsx|239d1e76|사업과제정보": {
+      "status": "ok",
+      "sha256": "8f651ccc4ec76c6c867568d62cee13b679ec10eed0f9a1bf5a17991319b40dcd",
+      "rows_written": 41619,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:44Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2011",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|생물자원": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 185140,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|생명정보": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 3619,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|신품종": {
+      "status": "empty",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 0,
+      "parquet": "",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {},
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|화합물": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 16304,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|소프트웨어": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 1350,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|연구보고서": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 8405,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|기술요약정보": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 4035,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|연구시설장비": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 6610,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2011년연구개발성과물.xlsx|30465e9d|표준": {
+      "status": "ok",
+      "sha256": "3d88a95692be70eb68684178617f0f7964d210be9b37ac2513ca33bd9d484052",
+      "rows_written": 159,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2011/data.parquet",
+      "finished_at": "2026-12-14T08:42:45Z",
+      "type_counts_first_rows": {
+        "str": 1749
+      },
+      "dataset": "research_assets",
+      "file_year": "2011",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2012년SCI(E)논문.xlsx|c4a97f39|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "d15d2ae8a856a359eb6ea899fdfbd95a49eef8d56d715982598ad957c49612fc",
+      "rows_written": 50319,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:46Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2012",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2012년공동위탁정보.xlsx|3614512e|공동위탁정보": {
+      "status": "ok",
+      "sha256": "59e2aa9725f743b8411ea69ec34f663c1b8ad0242973c77650d10c7fc712568c",
+      "rows_written": 18597,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:47Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2012",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2012년국내(외)특허.xlsx|81d6d99c|국내(외)특허": {
+      "status": "ok",
+      "sha256": "2fc4fc972ae9ab0e1f1d968672bb8e8ca86e571f9c3faf67560232bb446f1e4e",
+      "rows_written": 48219,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:48Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2012",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2012년사업과제정보.xlsx|53deea71|사업과제정보": {
+      "status": "ok",
+      "sha256": "3866d70ba0f5092a41c31ea287b95cae31aedf00051f7ea917b3b3fd33bf09df",
+      "rows_written": 49948,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:55Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2012",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|생물자원": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 23385,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:55Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|생명정보": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 101447,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|신품종": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 95,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 1805
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|화합물": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 10127,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|소프트웨어": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 1229,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|연구보고서": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 11689,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|기술요약정보": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 7313,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|연구시설장비": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 6581,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2012년연구개발성과물.xlsx|c26a76b9|표준": {
+      "status": "ok",
+      "sha256": "cf2fc93c392f1ffc799ad3d3007004945d6cffab86240cefb7524facf3270adb",
+      "rows_written": 26,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2012/data.parquet",
+      "finished_at": "2026-12-14T08:42:56Z",
+      "type_counts_first_rows": {
+        "str": 286
+      },
+      "dataset": "research_assets",
+      "file_year": "2012",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2013년SCI(E)논문.xlsx|8ca12c73|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "f5518ecd801d2c6a031b4e341149ffd328632fd12bfcf971c72ff8a2d9d2448b",
+      "rows_written": 42287,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:42:57Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2013",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2013년공동위탁정보.xlsx|39f0a248|공동위탁정보": {
+      "status": "ok",
+      "sha256": "932ec177426dc53b050f32bc54bc951b6566d172a542adce5c18c021f2e7034d",
+      "rows_written": 20675,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:42:57Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2013",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2013년국내(외)특허.xlsx|97add138|국내(외)특허": {
+      "status": "ok",
+      "sha256": "4b80074be091acef3691edcc7fc0c2eeae0926b0d67db8fcf00f49fae6c23e78",
+      "rows_written": 52401,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:42:58Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2013",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2013년사업과제정보.xlsx|2c60392d|사업과제정보": {
+      "status": "ok",
+      "sha256": "56fafcf1cf5eaaca019c5a69378dc4a4ab82d989ca53a124b50e87502b2840a8",
+      "rows_written": 50865,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:05Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2013",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|생물자원": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 222739,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|생명정보": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 1357,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|신품종": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 52,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 988
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|화합물": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 36964,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|소프트웨어": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 2166,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|연구보고서": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 13487,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|기술요약정보": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 7707,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:07Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|연구시설장비": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 5979,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:08Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2013년연구개발성과물.xlsx|7cb25910|표준": {
+      "status": "ok",
+      "sha256": "1fe1cf7745f7660d8536822b5a2db14fb45d2b898d5d58b991234fffcc0f433a",
+      "rows_written": 25,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2013/data.parquet",
+      "finished_at": "2026-12-14T08:43:08Z",
+      "type_counts_first_rows": {
+        "str": 275
+      },
+      "dataset": "research_assets",
+      "file_year": "2013",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2014년SCI(E)논문.xlsx|fe44ad04|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "a136ecd5696be0cb61716bfd933b1edbd31a7b4607d84e15cb22af77291477f2",
+      "rows_written": 68880,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:09Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2014",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2014년공동위탁정보.xlsx|0b78effb|공동위탁정보": {
+      "status": "ok",
+      "sha256": "14edd26b18b672a463a1355a202705d04d21386123b0cda56a22d2928e2ec2ec",
+      "rows_written": 19210,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:09Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2014",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2014년국내(외)특허.xlsx|729835d9|국내(외)특허": {
+      "status": "ok",
+      "sha256": "8b7ceafcb37ea20bea705d9737b938c687ca036de53393d7e4c3a24381653e00",
+      "rows_written": 63675,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:11Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2014",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2014년사업과제정보.xlsx|2cce403d|사업과제정보": {
+      "status": "ok",
+      "sha256": "8081301f9920550195094ba2123acfe5a40f088d25fb674aa5471e4794c4984e",
+      "rows_written": 53493,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:18Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2014",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|생물자원": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 159851,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:19Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|생명정보": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 19410,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:20Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|신품종": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 68,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:20Z",
+      "type_counts_first_rows": {
+        "str": 1564
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|화합물": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 78083,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:20Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|소프트웨어": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 2596,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:21Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|연구보고서": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 13164,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:21Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|기술요약정보": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 4896,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:21Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|연구시설장비": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 4922,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:22Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2014년연구개발성과물.xlsx|7ba01bb7|표준": {
+      "status": "ok",
+      "sha256": "d94ba56af212c95d73c76a7212a6f4f6a537be079fb5439dc0118c7a32aa21fc",
+      "rows_written": 32,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2014/data.parquet",
+      "finished_at": "2026-12-14T08:43:22Z",
+      "type_counts_first_rows": {
+        "str": 352
+      },
+      "dataset": "research_assets",
+      "file_year": "2014",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2015년SCI(E)논문.xlsx|1f035421|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "c1190b74028fd3460eafeaa03a2c53b5397e31bbdd9cb9a2c0859ee276c28c58",
+      "rows_written": 68489,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:23Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2015",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2015년공동위탁정보.xlsx|a3e83b6b|공동위탁정보": {
+      "status": "ok",
+      "sha256": "10aeb0f709ef0d2508e7effb7857e48551f19438e984c4eef49aef9743d6a7fe",
+      "rows_written": 22777,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:23Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2015",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2015년국내(외)특허.xlsx|84b9dba0|국내(외)특허": {
+      "status": "ok",
+      "sha256": "4b3b25ed6d2f1d2d8ce206130d79d22a9c3428adbe12f4db734ae705d97fef6d",
+      "rows_written": 62392,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:25Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2015",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-161240767|2015년사업과제정보.xlsx|1c250b3b|사업과제정보": {
+      "status": "ok",
+      "sha256": "4fd88167c227156ae1c08ce9d5c37c3eb0390034a4fc0c38b5fb634da466a7aa",
+      "rows_written": 54433,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:33Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2015",
+      "sheet": "사업과제정보"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|생물자원": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 43097,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:33Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|생명정보": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 1317,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:33Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|신품종": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 88,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:33Z",
+      "type_counts_first_rows": {
+        "str": 1672
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|화합물": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 82677,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|소프트웨어": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 2808,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|연구보고서": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 10293,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|기술요약정보": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 5230,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|연구시설장비": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 5217,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2015년연구개발성과물.xlsx|c478edc0|표준": {
+      "status": "ok",
+      "sha256": "2bcc7ae3cf042ab9f51fe2a999cedc23ee96d108e0de1bff90c40c535c1acf49",
+      "rows_written": 37,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2015/data.parquet",
+      "finished_at": "2026-12-14T08:43:34Z",
+      "type_counts_first_rows": {
+        "str": 407
+      },
+      "dataset": "research_assets",
+      "file_year": "2015",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2016년SCI(E)논문.xlsx|7eb84ca4|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "f68a8ac153972e9f43428d41e893128e89abe95b5f44767aef68e99dd1a4f315",
+      "rows_written": 72446,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:35Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2016",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2016년공동위탁정보.xlsx|35513f93|공동위탁정보": {
+      "status": "ok",
+      "sha256": "038857cdc572a2f8667ea56d7657e1b47b3bd105353b280e3854625bd15c17fb",
+      "rows_written": 25704,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:36Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2016",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2016년국내(외)특허.xlsx|f77445db|국내(외)특허": {
+      "status": "ok",
+      "sha256": "0fa6702ce63588b2e630728da7431033b5a629702febf70b8cdccdf590b69f7d",
+      "rows_written": 73254,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:37Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2016",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2016년기술료.xlsx|224e0663|기술료": {
+      "status": "ok",
+      "sha256": "ef7c92bc7d468e348b84f2b48ae684d107efb7180da765f75f0eb902ca7d8634",
+      "rows_written": 8865,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:38Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2016",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2016년사업과제정보.xlsx|d3f7bcc0|사업과제정보": {
+      "status": "ok",
+      "sha256": "c5c55607ee1a90c572dfe53b6b1fc16989ab16522b99dfb7a5db9099d136d513",
+      "rows_written": 54827,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:46Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2016",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2016년사업화.xlsx|5d435ea6|사업화": {
+      "status": "ok",
+      "sha256": "78906e2a40d3899ca62e9570ee8bda01b2367f335e3b2ec636c8d46d57d758c2",
+      "rows_written": 28025,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:47Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2016",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|생물자원": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 51371,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:47Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|생명정보": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 9021,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:47Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|신품종": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 78,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:47Z",
+      "type_counts_first_rows": {
+        "str": 1482
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|화합물": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 36479,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:47Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|소프트웨어": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 3165,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 4361,
+        "date": 26,
+        "float": 13
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|연구보고서": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 10561,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|기술요약정보": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 1336,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|연구시설장비": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 4918,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2016년연구개발성과물.xlsx|5858034f|표준": {
+      "status": "ok",
+      "sha256": "f12e8e64f91bdfe0d9a86914214005f128bf6c23b24a6b4f83c39787a331e43c",
+      "rows_written": 58,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 638
+      },
+      "dataset": "research_assets",
+      "file_year": "2016",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2016년연수지원.xlsx|e1d901c5|연수지원": {
+      "status": "ok",
+      "sha256": "98795a6bab93e4c0b30c2fa56a6b1e7015bf485cdc2b67e2c030833b68ee8c00",
+      "rows_written": 2822,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2016",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2016년인력양성.xlsx|ddc252f9|인력양성": {
+      "status": "ok",
+      "sha256": "c60f372075af203349026ad39c7199a00478dad95e1a2ddbee833dabed494d1e",
+      "rows_written": 1534,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2016/data.parquet",
+      "finished_at": "2026-12-14T08:43:48Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2016",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2017년SCI(E)논문.xlsx|6123bb50|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "6ccf20354ae280819f231a783e05b2988244bc470594534db6b05b8cbf1f5564",
+      "rows_written": 78484,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:43:49Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2017",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2017년공동위탁정보.xlsx|b8879573|공동위탁정보": {
+      "status": "ok",
+      "sha256": "7febeba9b03508ec2edd521c9ac39611254ffd394012cef430847b69e9e01148",
+      "rows_written": 26167,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:43:50Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2017",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2017년국내(외)특허.xlsx|165af662|국내(외)특허": {
+      "status": "ok",
+      "sha256": "e821002d92d5e827b6b99d32e664a295142abfdd354f99e111f9031012905af2",
+      "rows_written": 79715,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:43:52Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2017",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2017년기술료.xlsx|20ffabdb|기술료": {
+      "status": "ok",
+      "sha256": "3123e4d894c6eaf9a90bffdac3a00111655c3881738e60f4446436b2a9396765",
+      "rows_written": 8951,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:43:52Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2017",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2017년사업과제정보.xlsx|f70dc301|사업과제정보": {
+      "status": "ok",
+      "sha256": "ab856161113a3c40441d3a9e0498f0ed20543341c894099c71be9d7f37b83e9c",
+      "rows_written": 61280,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:01Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2017",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2017년사업화.xlsx|6bb47e41|사업화": {
+      "status": "ok",
+      "sha256": "8e061e873fb40a999207b7bbc229274e53e0f57058b286b5eecb3bd058033946",
+      "rows_written": 32994,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:02Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2017",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|생물자원": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 122647,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:03Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|생명정보": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 3234,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:03Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|신품종": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 66,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:03Z",
+      "type_counts_first_rows": {
+        "str": 1518
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|화합물": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 94950,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|소프트웨어": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 3645,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 4370,
+        "date": 20,
+        "float": 10
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|연구보고서": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 9754,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|기술요약정보": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 2256,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|연구시설장비": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 5146,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2017년연구개발성과물.xlsx|31884e2d|표준": {
+      "status": "ok",
+      "sha256": "e4ebe90e10c7e7f8ad152512f7d6cd125c3d26030051f9b3f03ac6e42bf59216",
+      "rows_written": 80,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 880
+      },
+      "dataset": "research_assets",
+      "file_year": "2017",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2017년연수지원.xlsx|bc877c0e|연수지원": {
+      "status": "ok",
+      "sha256": "ea7107425cfd9b6cef4f35f3e2844f0b7615edb168271be7b5313d0df1064dcf",
+      "rows_written": 2889,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2017",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2017년인력양성.xlsx|84ba72ab|인력양성": {
+      "status": "ok",
+      "sha256": "1a82cbe4cf356c0bbe8e42c93ba7cdbe1d874e83622c869ca23ed041ab733c2c",
+      "rows_written": 1531,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2017/data.parquet",
+      "finished_at": "2026-12-14T08:44:04Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2017",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2018년SCI(E)논문.xlsx|f5b56f16|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "940bf0724a72cadac2ab0c3e7c919827b3d02014a58cdda4a9b9588f11c5a894",
+      "rows_written": 81555,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:06Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2018",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2018년공동위탁정보.xlsx|fba32d6d|공동위탁정보": {
+      "status": "ok",
+      "sha256": "977599c4d75528d7d6c28330eb838105d6a2582e2c8b39caaba8c32214ec090a",
+      "rows_written": 26040,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:06Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2018",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2018년국내(외)특허.xlsx|f1ade774|국내(외)특허": {
+      "status": "ok",
+      "sha256": "2133572ffd5d6596fab31d0694240daf9b2a4c4ba3ea4564463609080b06ba11",
+      "rows_written": 78478,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:08Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2018",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2018년기술료.xlsx|f122cc3d|기술료": {
+      "status": "ok",
+      "sha256": "9c84e1a3e632ddf88d886f24543e49f3ed19a9e2ca5bb96a89bba32455080c83",
+      "rows_written": 9029,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:08Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2018",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2018년사업과제정보.xlsx|5411b927|사업과제정보": {
+      "status": "ok",
+      "sha256": "0b6250f6bd66af446a9e01e18707d9a11aeebfa5ae9d6fae46f85246f4a6d1e8",
+      "rows_written": 63697,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:18Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2018",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2018년사업화.xlsx|6f9a807d|사업화": {
+      "status": "ok",
+      "sha256": "41f880957bb8657634a04bfe57ac70b42b63c079e5a3e58fad72b35603b8ad9d",
+      "rows_written": 26171,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2018",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|생물자원": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 2447,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|생명정보": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 3543,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|신품종": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 86,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 1978
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|화합물": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 51664,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|소프트웨어": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 4398,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:19Z",
+      "type_counts_first_rows": {
+        "str": 4373,
+        "date": 18,
+        "float": 9
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|연구보고서": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 10768,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|기술요약정보": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 2005,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|연구시설장비": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 5061,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 7201,
+        "date": 200,
+        "float": 399
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2018년연구개발성과물.xlsx|a9d6baa4|표준": {
+      "status": "ok",
+      "sha256": "4a6b239b08286bb8b98becb2572c3e4449c82d3981d598e5fd1e33a5c875c505",
+      "rows_written": 81,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 891
+      },
+      "dataset": "research_assets",
+      "file_year": "2018",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2018년연수지원.xlsx|1ef37d85|연수지원": {
+      "status": "ok",
+      "sha256": "e07c57200cd6d9ea0902dec2fca64251d841ae8be37bdc8eca6e007ff4fe8010",
+      "rows_written": 2539,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2018",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2018년인력양성.xlsx|8ea01d5a|인력양성": {
+      "status": "ok",
+      "sha256": "e268abb9e6bd1d2567f6eb71858d294ec1dabc4ada96e12543eacbb6e8ffb381",
+      "rows_written": 1052,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2018/data.parquet",
+      "finished_at": "2026-12-14T08:44:20Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2018",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2019년SCI(E)논문.xlsx|26fa171b|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "e403c81fb0b546a461b3ee32a6febe1cca8296a1a27e14211d714c6bfa4f2369",
+      "rows_written": 81222,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:22Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2019",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2019년공동위탁정보.xlsx|180e5d95|공동위탁정보": {
+      "status": "ok",
+      "sha256": "b1a69392d98ab0716a782c3883028166b94efac5e79aa94e6d6ec39622283426",
+      "rows_written": 26841,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:22Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2019",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2019년국내(외)특허.xlsx|20da8643|국내(외)특허": {
+      "status": "ok",
+      "sha256": "7b2f9d4152fcfe32aa11ff119c564fa59bfb5fcddaa588460d420d6506c61385",
+      "rows_written": 79626,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:24Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2019",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2019년기술료.xlsx|47ac1f32|기술료": {
+      "status": "ok",
+      "sha256": "8ba2ebb9b4a4fcde5ed2fc64dcf87c4b402a3309a1b4277ed7e4556325badc5c",
+      "rows_written": 8858,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:24Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2019",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2019년사업과제정보.xlsx|dbdf755e|사업과제정보": {
+      "status": "ok",
+      "sha256": "ff7b65a6031a47af988afa4b3ade7b60b68eff98848425043a619f05e176e8cb",
+      "rows_written": 70288,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:35Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2019",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2019년사업화.xlsx|61026ef8|사업화": {
+      "status": "ok",
+      "sha256": "ac53c43fcf5fbddd9ff6b549b5f0be6b1c754e835aad28be9b6e6bc15cefce3c",
+      "rows_written": 28800,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:35Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2019",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|생물자원": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 382298,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|생명정보": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 4319,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|신품종": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 70,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 1330
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|화합물": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 40014,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 1800,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|소프트웨어": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 3857,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 4327,
+        "date": 49,
+        "float": 24
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|연구보고서": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 11062,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|기술요약정보": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 2373,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|연구시설장비": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 4131,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:38Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2019년연구개발성과물.xlsx|66dc6d86|표준": {
+      "status": "ok",
+      "sha256": "b7f1bcb2f2995ec337b8741e9a491bcd22b54c4e564bd8faa36eff05bb38de51",
+      "rows_written": 150,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:39Z",
+      "type_counts_first_rows": {
+        "str": 1650
+      },
+      "dataset": "research_assets",
+      "file_year": "2019",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2019년연수지원.xlsx|e9f778f2|연수지원": {
+      "status": "ok",
+      "sha256": "cbd65e833d7db6378f76dd81e372fd42f1d3c28ba5762dbae43bb3911a57ba98",
+      "rows_written": 2216,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:39Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2019",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2019년인력양성.xlsx|364c1d73|인력양성": {
+      "status": "ok",
+      "sha256": "75942eeb8f2a35fd8674ba0c467299c2e35750a644282babfbdac6d76463902b",
+      "rows_written": 1271,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2019/data.parquet",
+      "finished_at": "2026-12-14T08:44:39Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2019",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2020년SCI(E)논문.xlsx|d12a8af0|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "9f4088f8ad13d17b149892bdb1fc0893e346c8595d1efd4244519a4d1cab47ec",
+      "rows_written": 84156,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:40Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2020",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2020년공동위탁정보.xlsx|02ad758c|공동위탁정보": {
+      "status": "ok",
+      "sha256": "12d5e5de221e07c78febb14ecefcd64908c447de83de4e3a90570f17c5c58351",
+      "rows_written": 30008,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:41Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2020",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2020년국내(외)특허.xlsx|f798a30b|국내(외)특허": {
+      "status": "ok",
+      "sha256": "f528d43ca0bdb253b7efbc4fddfc343909815a0450e05ddc765efa39974ce27f",
+      "rows_written": 87721,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:43Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2020",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2020년기술료.xlsx|cba3da61|기술료": {
+      "status": "ok",
+      "sha256": "97adfc2a79e1d1a641d26608d504d014cb7a0c297999c4bc0fb941a0af5e883b",
+      "rows_written": 9974,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:43Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2020",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2020년사업과제정보.xlsx|3f017de4|사업과제정보": {
+      "status": "ok",
+      "sha256": "386908915eaec44b744ca70dd9f4d7e58e106216ec473add32fa391778228f2c",
+      "rows_written": 73501,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:54Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2020",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2020년사업화.xlsx|1cc9cabd|사업화": {
+      "status": "ok",
+      "sha256": "ec619b5d95ba3d42626351e33bf389ad402c524d5422850bc16908e2949335aa",
+      "rows_written": 32910,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:55Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2020",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|생물자원": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 27990,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:55Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|생명정보": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 9420,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:55Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|신품종": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 54,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:55Z",
+      "type_counts_first_rows": {
+        "str": 1242
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|화합물": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 27510,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 2200,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|소프트웨어": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 4858,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 4560,
+        "date": 27,
+        "float": 13
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|연구보고서": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 13640,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|기술요약정보": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 3456,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|연구시설장비": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 4590,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2020년연구개발성과물.xlsx|e6cab73c|표준": {
+      "status": "ok",
+      "sha256": "29f52e4490dc5676917e5ba69ba3dcebe943405b72de910a838b95d4a1456f76",
+      "rows_written": 324,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2020",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2020년연수지원.xlsx|da30b33e|연수지원": {
+      "status": "ok",
+      "sha256": "a2a0eb4a724c25077b78b6c395aac41535ed22e565023f0ccbbbc9119ea63a92",
+      "rows_written": 1014,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2020",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2020년인력양성.xlsx|3bc7ad6f|인력양성": {
+      "status": "ok",
+      "sha256": "b53e166efa3db09e44af82251f7d205ff4b132e3444bb094e3276ea5543e2975",
+      "rows_written": 1309,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2020/data.parquet",
+      "finished_at": "2026-12-14T08:44:56Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2020",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2021년SCI(E)논문.xlsx|67988955|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "e266b888ac616a9bf3c2a493071372fc524dc3a55b36a0c60a3bcdc3095953a5",
+      "rows_written": 93930,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:44:58Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2021",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2021년공동위탁정보.xlsx|c10445ca|공동위탁정보": {
+      "status": "ok",
+      "sha256": "00e010a3b35cc61363a4e57e88a9804927861851995b5dd6e1c4a8b338e97245",
+      "rows_written": 32303,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:44:58Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2021",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2021년국내(외)특허.xlsx|c380c830|국내(외)특허": {
+      "status": "ok",
+      "sha256": "ca697267819e539bf0604bf006c11f6a43c0737be1dd5e798e8908880a83d334",
+      "rows_written": 84712,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:00Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2021",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2021년기술료.xlsx|9ae1e359|기술료": {
+      "status": "ok",
+      "sha256": "0c5e2ee32ad8707916a1b4156b6998e0e1fdb08772bcde82f193add986ea2992",
+      "rows_written": 8482,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:01Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2021",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2021년사업과제정보.xlsx|65f882cf|사업과제정보": {
+      "status": "ok",
+      "sha256": "12c8307959ebb568c7d350a48a3255ae3fdc9529699e90f21c6582cdab8b8128",
+      "rows_written": 74745,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:12Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2021",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2021년사업화.xlsx|edb9243b|사업화": {
+      "status": "ok",
+      "sha256": "28366dea2b312074abbea694635efe23a4bf17a7ab555ed9fdf97214657de708",
+      "rows_written": 25403,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2021",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|생물자원": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 3219,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|생명정보": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 6471,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|신품종": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 65,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 1495
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|화합물": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 30522,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 2200,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|소프트웨어": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 4388,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 4549,
+        "date": 34,
+        "float": 17
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|연구보고서": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 11959,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:13Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|기술요약정보": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 2024,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:14Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|연구시설장비": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 5888,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:14Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2021년연구개발성과물.xlsx|b4dbca6f|표준": {
+      "status": "ok",
+      "sha256": "bdcbaee94bd1d97e6773e189b7a669f996ad5c7cc03f115d3c76da861460b8b6",
+      "rows_written": 369,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:14Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2021",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2021년연수지원.xlsx|f4948b36|연수지원": {
+      "status": "ok",
+      "sha256": "ac6cccb4b407f6a8f7f41bbdaeec53eeeccc9593c04b46be77a7da44e0ad1939",
+      "rows_written": 1344,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:14Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2021",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2021년인력양성.xlsx|c1cbad3b|인력양성": {
+      "status": "ok",
+      "sha256": "2262d6f7869a210ec3431ae0cf013155bd43b685647a5c0895b12dd2234e980c",
+      "rows_written": 1065,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2021/data.parquet",
+      "finished_at": "2026-12-14T08:45:14Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2021",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2022년SCI(E)논문.xlsx|31a8129d|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "9a9a36e55490a9c2195ed246dc5b1dd8252fc926d64da1a0935b8bdb173afcda",
+      "rows_written": 96886,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:16Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2022",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2022년공동위탁정보.xlsx|becb080e|공동위탁정보": {
+      "status": "ok",
+      "sha256": "660ce1a9d46816bcc4a7af84de2c3a93728803a15d98e9c94e1f8f421ab84507",
+      "rows_written": 36228,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:16Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2022",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2022년국내(외)특허.xlsx|9a0e9111|국내(외)특허": {
+      "status": "ok",
+      "sha256": "180134e637207f7b23af05c54d9b0c5f65aef0689589d0a81a187b2beda2d911",
+      "rows_written": 97474,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:18Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2022",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2022년기술료.xlsx|68e0b5ed|기술료": {
+      "status": "ok",
+      "sha256": "8851c1eb936d65a8e5e88b012a813eddd4e5e5dc047f72da97086565583e5130",
+      "rows_written": 7876,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:19Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2022",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2022년사업과제정보.xlsx|2f34ed5b|사업과제정보": {
+      "status": "ok",
+      "sha256": "6bab0b376e51892e1f826f07615ec76c22a942037edcae96298b970a426aae69",
+      "rows_written": 76052,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:32Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2022",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2022년사업화.xlsx|b3925e56|사업화": {
+      "status": "ok",
+      "sha256": "07579507b39d0c6f562bebdadf66a8375a9a4fae26e064edb674f8052ba4d6e6",
+      "rows_written": 32068,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:32Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2022",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|생물자원": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 2884,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|생명정보": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 22294,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|신품종": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 52,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 1196
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|화합물": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 29123,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2200,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|소프트웨어": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 3871,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 4569,
+        "date": 21,
+        "float": 10
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|연구보고서": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 11051,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|기술요약정보": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 5444,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|연구시설장비": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 5956,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2022년연구개발성과물.xlsx|529881c2|표준": {
+      "status": "ok",
+      "sha256": "565a3492247af6550f6ab7e892a240f5abc88b843e19a11e2ef886c361d172a7",
+      "rows_written": 1410,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2022",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2022년연수지원.xlsx|1419c898|연수지원": {
+      "status": "ok",
+      "sha256": "5c9606c8e58f96317280fdc36aa5aed7eb9775a67ae0f0d1528bbf28e222b3c5",
+      "rows_written": 1638,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2022",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2022년인력양성.xlsx|5914eaa8|인력양성": {
+      "status": "ok",
+      "sha256": "cfd88975103254477e3132d668cb6dc2265420f4758f517e1da6d3ab76f34f68",
+      "rows_written": 1314,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2022/data.parquet",
+      "finished_at": "2026-12-14T08:45:33Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2022",
+      "sheet": "인력양성"
+    },
+    "20261214-163547166|2023년SCI(E)논문.xlsx|7d60a618|SCI(E)논문": {
+      "status": "ok",
+      "sha256": "a274dc7a3b215ac2caa6d7ce287a3117e13b930ba9e3ca10a6d04c1417c5e0f8",
+      "rows_written": 92227,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/publications/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:35Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "publications",
+      "file_year": "2023",
+      "sheet": "SCI(E)논문"
+    },
+    "20261214-161240767|2023년공동위탁정보.xlsx|b1d33366|공동위탁정보": {
+      "status": "ok",
+      "sha256": "c34869648e3f8c48108f66d362dbcb471db55b530fa08028bfc016b839e5dcc1",
+      "rows_written": 39681,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/participants/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:36Z",
+      "type_counts_first_rows": {
+        "str": 4400,
+        "float": 600
+      },
+      "dataset": "participants",
+      "file_year": "2023",
+      "sheet": "공동위탁정보"
+    },
+    "20261214-163547166|2023년국내(외)특허.xlsx|a012b005|국내(외)특허": {
+      "status": "ok",
+      "sha256": "d4d83347af0ca679abbe6525a3833c7c5113d12c08010e86a93df64a6ae76c44",
+      "rows_written": 100897,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/patents/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:38Z",
+      "type_counts_first_rows": {
+        "str": 5400
+      },
+      "dataset": "patents",
+      "file_year": "2023",
+      "sheet": "국내(외)특허"
+    },
+    "20261214-163547166|2023년기술료.xlsx|02d71944|기술료": {
+      "status": "ok",
+      "sha256": "d059ec5b521f22fccab51b73011e1185568c0ad88f7c2af3f1717d2829df99df",
+      "rows_written": 11768,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/technology_fees/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:38Z",
+      "type_counts_first_rows": {
+        "str": 5200
+      },
+      "dataset": "technology_fees",
+      "file_year": "2023",
+      "sheet": "기술료"
+    },
+    "20261214-161240767|2023년사업과제정보.xlsx|12f09db5|사업과제정보": {
+      "status": "ok",
+      "sha256": "c1153deba4855caca6c8af54dc3ab21b2f09b58cd87c439ea156804c73ee5f23",
+      "rows_written": 71804,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/projects/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:50Z",
+      "type_counts_first_rows": {
+        "str": 23000,
+        "float": 5200
+      },
+      "dataset": "projects",
+      "file_year": "2023",
+      "sheet": "사업과제정보"
+    },
+    "20261214-163547166|2023년사업화.xlsx|b8559997|사업화": {
+      "status": "ok",
+      "sha256": "cf4562d76992c8660f34a77bb3a8fecc67f4ffd7ebf53872e8a672d6f1f07992",
+      "rows_written": 31598,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/commercialization/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:50Z",
+      "type_counts_first_rows": {
+        "str": 4400
+      },
+      "dataset": "commercialization",
+      "file_year": "2023",
+      "sheet": "사업화"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|생물자원": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 1094,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:50Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|생명정보": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 14197,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|신품종": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 146,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 3358
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|화합물": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 16794,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 2200,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|소프트웨어": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 4803,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 4426,
+        "date": 116,
+        "float": 58
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|연구보고서": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 9992,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|기술요약정보": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 4228,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|연구시설장비": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 4729,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2023년연구개발성과물.xlsx|85ce72f5|표준": {
+      "status": "ok",
+      "sha256": "10b21fce88c2f490fd3cdb9b003fdadce3ef269906382b646bdafa7ef1cc3e46",
+      "rows_written": 1348,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2023",
+      "sheet": "표준"
+    },
+    "20261214-163547166|2023년연수지원.xlsx|6f13a6b7|연수지원": {
+      "status": "ok",
+      "sha256": "27db888d2b8385762b741444679aa46b20ddd39a92d53d0a9a91ce9c0c5cae1e",
+      "rows_written": 2914,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/training/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 4200
+      },
+      "dataset": "human_resources",
+      "file_year": "2023",
+      "sheet": "연수지원"
+    },
+    "20261214-163547166|2023년인력양성.xlsx|f67c29dd|인력양성": {
+      "status": "ok",
+      "sha256": "3e30ddfb728570a4bbba46a4ef89f7385bf229ca389cc4e720656b1747a4719c",
+      "rows_written": 1860,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/human_resources/workforce/year=2023/data.parquet",
+      "finished_at": "2026-12-14T08:45:51Z",
+      "type_counts_first_rows": {
+        "str": 12200
+      },
+      "dataset": "human_resources",
+      "file_year": "2023",
+      "sheet": "인력양성"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|생물자원": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 182,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생물자원/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {
+        "str": 2002
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "생물자원"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|생명정보": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 8495,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/생명정보/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {
+        "str": 2600
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "생명정보"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|신품종": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 67,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/신품종/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:03Z",
+      "type_counts_first_rows": {
+        "str": 1541
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "신품종"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|화합물": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 12504,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/화합물/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 2200,
+        "float": 200
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "화합물"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|소프트웨어": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 1473,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/소프트웨어/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 4591,
+        "date": 6,
+        "float": 3
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "소프트웨어"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|연구보고서": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 1907,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구보고서/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 2400
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "연구보고서"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|기술요약정보": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 4370,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/기술요약정보/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 2800
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "기술요약정보"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|연구시설장비": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 492,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/연구시설장비/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 7200,
+        "date": 200,
+        "float": 400
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "연구시설장비"
+    },
+    "20261214-162508279|2025년연구개발성과물.xlsx|a7fe989f|표준": {
+      "status": "ok",
+      "sha256": "a6c5c9da4def975ebea0774e3f307d7e8f7e6fa01e0318abce0bdc0012bae178",
+      "rows_written": 221,
+      "parquet": "/Users/gisadomars/Research/agri-innovation-policy/data/ntis/parquet/research_assets/표준/year=2025/data.parquet",
+      "finished_at": "2026-12-14T08:46:04Z",
+      "type_counts_first_rows": {
+        "str": 2200
+      },
+      "dataset": "research_assets",
+      "file_year": "2025",
+      "sheet": "표준"
+    }
+  },
+  "phases": {},
+  "updated_at": "2026-12-14T08:46:04Z"
+}

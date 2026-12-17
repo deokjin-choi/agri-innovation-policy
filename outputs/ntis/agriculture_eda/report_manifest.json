@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-14T09:03:33Z",
+  "narrative_report": "docs/ntis/agriculture_innovation_eda_report.md",
+  "narrative_overwritten": false,
+  "n_figures": 16,
+  "figures": [
+    "01_investment_national_and_agriculture.png",
+    "02_agriculture_share_of_national.png",
+    "03_ministry_A_investment.png",
+    "04_tech_portfolio_buckets.png",
+    "05_tech_share_heatmap.png",
+    "06_performer_share_A.png",
+    "07_bucket_performer_heatmap.png",
+    "08_stage_A.png",
+    "09_firm_involvement_A.png",
+    "10_collaboration_A.png",
+    "11_outcomes_A.png",
+    "12_outcomes_by_bucket.png",
+    "13_mechanization_investment.png",
+    "14_labor_saving_sets.png",
+    "15_population_definitions.png",
+    "16_linkage_and_coverage.png"
+  ],
+  "missing": []
+}

@@ -96,3 +96,8 @@ flowchart TB
 | `data/` | Dataset inventory, sources, build notes |
 | `analysis/` | Classification and empirical scripts/notebooks |
 | `references/` | RP, policy docs, and other non-academic materials |
+| `scripts/ntis/` | NTIS bulk inventory, Parquet build, exploratory analysis |
+| `docs/ntis/` | Data dictionary, population rules, EDA report |
+| `outputs/ntis/` | Aggregate tables, figures, local dashboard |
+
+NTIS 조사·분석 배포본을 Parquet과 DuckDB로 만드는 방법과 탐색 결과의 위치는 [`docs/ntis/RUNBOOK.md`](docs/ntis/RUNBOOK.md)에 있다. 원본 ZIP, Parquet, DuckDB는 git에 올리지 않는다.

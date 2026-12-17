@@ -1,0 +1,547 @@
+﻿table,column,n_rows,n_nonnull,null_rate,approx_nunique,avg_length,sample_non_sensitive,sample_suppressed
+commercialization,성과발생년도,264920,264920,0.0,10,,2017 | 2020 | 2022 | 2023 | 2019,False
+commercialization,성과발생부처,264920,261953,0.0112,31,,,False
+commercialization,성과사업ID,264920,264530,0.001472,1653,,,False
+commercialization,성과사업명,264920,264530,0.001472,1513,,,False
+commercialization,세부성과관리번호,264920,264530,0.001472,271598,,,False
+commercialization,NTIS_성과ID,264920,264530,0.001472,264343,,,False
+commercialization,검증결과,264920,0,1.0,0,,,False
+commercialization,검증내역,264920,0,1.0,0,,,False
+commercialization,기술이전유형코드,264920,60680,0.77095,2,,02 | 01,False
+commercialization,기술이전유형,264920,60680,0.77095,2,,기타기술이전 | 기술실시,False
+commercialization,사업화형태코드,264920,264530,0.001472,6,,02 | 03 | 06 | 05 | 01,False
+commercialization,사업화형태,264920,264530,0.001472,6,,기술보유자의 직접사업화_기존업체-상품화 | 기술보유자의 직접사업화_기존업체-공정개선 | 기술이전_기존업체-공정개선 | 기술이전_기존업체-상품화 | 기술보유자의 직접사업화_창업,False
+commercialization,사업화명,264920,264530,0.001472,135490,,,False
+commercialization,사업화내용,264920,231686,0.125449,,41.7,,False
+commercialization,업체명,264920,264385,0.002019,53338,,,False
+commercialization,고용창출인원수(명),264920,264530,0.001472,184,,,False
+commercialization,기매출액(원),264920,264530,0.001472,10917,,,False
+commercialization,당해년도매출액(원),264920,264530,0.001472,81775,,,False
+commercialization,과제수행년도,264920,264530,0.001472,25,,2017 | 2016 | 2020 | 2019 | 2021,False
+commercialization,과제고유번호,264920,264530,0.001472,86443,,,False
+commercialization,(기관)세부과제번호,264920,264530,0.001472,72837,,,False
+commercialization,과제명-국문,264920,264530,0.001472,66274,,,False
+commercialization,prov_zip_id,264920,264920,0.0,1,,,False
+commercialization,prov_file,264920,264920,0.0,9,,,False
+commercialization,prov_sheet,264920,264920,0.0,1,,,False
+commercialization,prov_row,264920,264920,0.0,34292,,,False
+commercialization,prov_file_year,264920,264920,0.0,9,,,False
+commercialization,prov_crc32,264920,264920,0.0,9,,,False
+commercialization,prov_header_variant,264920,264920,0.0,1,,,False
+commercialization,prov_asset_type,264920,264920,0.0,1,,,False
+commercialization,(종료시)성과사업년도,264920,2577,0.990273,11,,2021 | 2020 | 2019 | 2022 | 2023,False
+commercialization,(종료시)성과사업부처,264920,2577,0.990273,14,,산업통상자원부 | 중소벤처기업부 | 국토교통부 | 환경부 | 과학기술정보통신부,False
+commercialization,year,264920,264920,0.0,9,,2017 | 2020 | 2022 | 2023 | 2019,False
+human_resources,성과발생년도,32691,32691,0.0,10,,2023 | 2017 | 2024 | 2016 | 2018,False
+human_resources,성과발생부처,32691,32679,0.000367,27,,,False
+human_resources,성과사업ID,32691,32689,6.1e-05,524,,,False
+human_resources,성과사업명,32691,32689,6.1e-05,487,,,False
+human_resources,세부성과관리번호,32691,32689,6.1e-05,30497,,,False
+human_resources,NTIS_성과ID,32691,32689,6.1e-05,32506,,,False
+human_resources,KISTEP_성과ID,32691,0,1.0,0,,,False
+human_resources,검증결과,32691,0,1.0,0,,,False
+human_resources,검증내역,32691,0,1.0,0,,,False
+human_resources,학술연수장기국내수,32691,18871,0.422746,44,,,False
+human_resources,학술연수장기국외수,32691,18871,0.422746,36,,,False
+human_resources,학술연수단기국내수,32691,18871,0.422746,104,,,False
+human_resources,학술연수단기국외수,32691,18871,0.422746,65,,,False
+human_resources,기술연수장기국내수,32691,18871,0.422746,41,,,False
+human_resources,기술연수장기국외수,32691,18871,0.422746,13,,0 | 1 | 2 | 3 | 4,False
+human_resources,기술연수단기국내수,32691,18871,0.422746,84,,,False
+human_resources,기술연수단기국외수,32691,18871,0.422746,28,,,False
+human_resources,과제수행년도,32691,32689,6.1e-05,14,,2016 | 2024 | 2017 | 2023 | 2019,False
+human_resources,과제고유번호,32691,32689,6.1e-05,12391,,,False
+human_resources,(기관)세부과제번호,32691,32689,6.1e-05,7139,,,False
+human_resources,과제명-국문,32691,32689,6.1e-05,6601,,,False
+human_resources,prov_zip_id,32691,32691,0.0,1,,,False
+human_resources,prov_file,32691,32691,0.0,18,,,False
+human_resources,prov_sheet,32691,32691,0.0,2,,,False
+human_resources,prov_row,32691,32691,0.0,2938,,,False
+human_resources,prov_file_year,32691,32691,0.0,9,,,False
+human_resources,prov_crc32,32691,32691,0.0,17,,,False
+human_resources,prov_header_variant,32691,32691,0.0,1,,,False
+human_resources,prov_asset_type,32691,32691,0.0,2,,,False
+human_resources,(종료시)성과사업년도,32691,2892,0.911535,2,,2024 | 2020,False
+human_resources,(종료시)성과사업부처,32691,2892,0.911535,6,,과학기술정보통신부 | 산업통상자원부 | 해양수산부 | 식품의약품안전처 | 국토교통부,False
+human_resources,이학박사남수,32691,13818,0.577315,39,,,False
+human_resources,이학박사여수,32691,13818,0.577315,20,,0 | 1 | 2 | 3 | 4,False
+human_resources,이학석사남수,32691,13818,0.577315,131,,,False
+human_resources,이학석사여수,32691,13818,0.577315,75,,,False
+human_resources,이학학사남수,32691,13818,0.577315,120,,,False
+human_resources,이학학사여수,32691,13818,0.577315,87,,,False
+human_resources,이학기타남수,32691,13818,0.577315,12,,0 | 5 | 1 | 12 | 2,False
+human_resources,이학기타여수,32691,13818,0.577315,8,,0 | 1 | 2 | 3 | 14,False
+human_resources,공학박사남수,32691,13818,0.577315,90,,,False
+human_resources,공학박사여수,32691,13818,0.577315,37,,,False
+human_resources,공학석사남수,32691,13818,0.577315,204,,,False
+human_resources,공학석사여수,32691,13818,0.577315,77,,,False
+human_resources,공학학사남수,32691,13818,0.577315,282,,,False
+human_resources,공학학사여수,32691,13818,0.577315,144,,,False
+human_resources,공학기타남수,32691,13818,0.577315,83,,,False
+human_resources,공학기타여수,32691,13818,0.577315,31,,,False
+human_resources,농림수산학박사남수,32691,13818,0.577315,23,,0 | 1 | 2 | 3 | 4,False
+human_resources,농림수산학박사여수,32691,13818,0.577315,11,,0 | 1 | 2 | 3 | 4,False
+human_resources,농림수산학석사남수,32691,13818,0.577315,39,,,False
+human_resources,농림수산학석사여수,32691,13818,0.577315,30,,,False
+human_resources,농림수산학학사남수,32691,13818,0.577315,40,,,False
+human_resources,농림수산학학사여수,32691,13818,0.577315,39,,,False
+human_resources,농림수산학기타남수,32691,13818,0.577315,14,,0 | 50 | 30 | 40 | 42,False
+human_resources,농림수산학기타여수,32691,13818,0.577315,6,,0 | 1 | 19 | 42 | 9,False
+human_resources,의학보건학박사남수,32691,13818,0.577315,22,,0 | 1 | 2 | 3 | 4,False
+human_resources,의학보건학박사여수,32691,13818,0.577315,21,,0 | 1 | 2 | 3 | 4,False
+human_resources,의학보건학석사남수,32691,13818,0.577315,44,,,False
+human_resources,의학보건학석사여수,32691,13818,0.577315,47,,,False
+human_resources,의학보건학학사남수,32691,13818,0.577315,60,,,False
+human_resources,의학보건학학사여수,32691,13818,0.577315,68,,,False
+human_resources,의학보건학기타남수,32691,13818,0.577315,4,,0 | 1 | 10 | 88,False
+human_resources,의학보건학기타여수,32691,13818,0.577315,5,,0 | 1 | 2 | 75 | 10,False
+human_resources,인문사회학박사남수,32691,13818,0.577315,26,,,False
+human_resources,인문사회학박사여수,32691,13818,0.577315,24,,0 | 1 | 2 | 3 | 4,False
+human_resources,인문사회학석사남수,32691,13818,0.577315,59,,,False
+human_resources,인문사회학석사여수,32691,13818,0.577315,59,,,False
+human_resources,인문사회학학사남수,32691,13818,0.577315,64,,,False
+human_resources,인문사회학학사여수,32691,13818,0.577315,67,,,False
+human_resources,인문사회학기타남수,32691,13818,0.577315,10,,0 | 1 | 7 | 14 | 21,False
+human_resources,인문사회학기타여수,32691,13818,0.577315,10,,0 | 1 | 2 | 3 | 6,False
+human_resources,기타박사남수,32691,13818,0.577315,25,,0 | 1 | 2 | 3 | 5,False
+human_resources,기타박사여수,32691,13818,0.577315,15,,0 | 1 | 2 | 3 | 4,False
+human_resources,기타석사남수,32691,13818,0.577315,52,,,False
+human_resources,기타석사여수,32691,13818,0.577315,44,,,False
+human_resources,기타학사남수,32691,13818,0.577315,52,,,False
+human_resources,기타학사여수,32691,13818,0.577315,51,,,False
+human_resources,기타기타남수,32691,13818,0.577315,69,,,False
+human_resources,기타기타여수,32691,13818,0.577315,43,,,False
+human_resources,year,32691,32691,0.0,9,,2023 | 2017 | 2024 | 2016 | 2018,False
+participants,과제수행연도,366160,366160,0.0,13,,2024 | 2023 | 2022 | 2021 | 2020,False
+participants,사업명,366160,366160,0.0,3195,,,False
+participants,부처명,366160,366160,0.0,38,,,False
+participants,공동위탁구분,366160,366160,0.0,2,,공동 | 위탁,False
+participants,상위과제(기관)연구개발과제번호,366160,366157,8e-06,99608,,,False
+participants,상위과제고유번호,366160,366160,0.0,163964,,,False
+participants,공동위탁과제번호,366160,365657,0.001374,163802,,,False
+participants,위탁과제명,366160,93163,0.745568,49028,,,False
+participants,참여형태코드,366160,285600,0.220013,6,,10 | 60 | 30 | 50 | 20,False
+participants,참여형태,366160,285600,0.220013,11,,연구·기술개발 | 기타 | 기술이전 및 사업화 | 인력양성 | 국제협약,False
+participants,참여국가코드,366160,366160,0.0,92,,,False
+participants,참여국가,366160,366160,0.0,92,,,False
+participants,수행기관명(정비),366160,366119,0.000112,40281,,,False
+participants,수행기관사업자등록번호(정비),366160,366160,0.0,109,,,True
+participants,연구수행주체코드,366160,366160,0.0,8,,03 | 05 | 99 | 02 | 04,False
+participants,연구수행주체,366160,366160,0.0,7,,대학 | 중소기업 | 기타 | 출연연구소 | 대기업,False
+participants,지역코드,366160,366160,0.0,19,,08 | 01 | 06 | 99 | 15,False
+participants,지역,366160,366160,0.0,19,,경기도 | 서울특별시 | 대전광역시 | 기타 | 경상남도,False
+participants,기초자치단체코드,366160,259197,0.292121,224,,,False
+participants,기초자치단체명,366160,259197,0.292121,213,,,False
+participants,총연구기간-시작연월일,366160,99782,0.727491,2405,,,False
+participants,총연구기간-종료연월일,366160,99781,0.727493,2073,,,False
+participants,당해연도 위탁연구개발과제연구비(원),366160,366160,0.0,7739,,,False
+participants,공동연구비지출금액(원),366160,366160,0.0,22262,,,False
+participants,공동연구비수입금액(원),366160,366160,0.0,17458,,,False
+participants,prov_zip_id,366160,366160,0.0,1,,,False
+participants,prov_file,366160,366160,0.0,13,,,False
+participants,prov_sheet,366160,366160,0.0,1,,,False
+participants,prov_row,366160,366160,0.0,43016,,,False
+participants,prov_file_year,366160,366160,0.0,13,,,False
+participants,prov_crc32,366160,366160,0.0,13,,,False
+participants,prov_header_variant,366160,366160,0.0,2,,,False
+participants,prov_asset_type,366160,366160,0.0,1,,,False
+participants,year,366160,366160,0.0,13,,2024 | 2023 | 2022 | 2021 | 2020,False
+patents,성과발생년도,1162774,1162774,0.0,19,,2023 | 2022 | 2024 | 2020 | 2021,False
+patents,성과발생부처,1162774,983361,0.154297,41,,,False
+patents,(종료시)성과사업년도,1162774,1073252,0.07699,18,,2023 | 2022 | 2020 | 2021 | 2017,False
+patents,(종료시)성과사업부처,1162774,1073252,0.07699,52,,,False
+patents,성과사업ID,1162774,1159214,0.003062,4368,,,False
+patents,성과사업명,1162774,1159214,0.003062,3869,,,False
+patents,세부성과관리번호,1162774,1015336,0.126799,906263,,,False
+patents,NTIS_성과ID,1162774,1159214,0.003062,1225755,,,False
+patents,KISTEP_성과ID,1162774,305066,0.737639,306794,,,False
+patents,검증결과,1162774,1159214,0.003062,2,,성공 | 무검증,False
+patents,검증내역,1162774,0,1.0,0,,,False
+patents,출원/등록 국가코드,1162774,1159214,0.003062,110,,,False
+patents,출원/등록 국가,1162774,1159214,0.003062,110,,,False
+patents,출원/등록 구분코드,1162774,1159214,0.003062,2,,1 | 2,False
+patents,출원/등록 구분,1162774,1159214,0.003062,2,,출원 | 등록,False
+patents,출원번호,1162774,771798,0.336244,571295,,,False
+patents,등록번호,1162774,387413,0.66682,284379,,,False
+patents,출원일자,1162774,771695,0.336333,5779,,,False
+patents,등록일자,1162774,387403,0.666829,5051,,,False
+patents,발명의 명칭,1162774,1159203,0.003071,552879,,,False
+patents,출원/등록 기관,1162774,1131760,0.026672,102346,,,False
+patents,공개유무,1162774,794919,0.31636,4,,N | Y | y | n,False
+patents,기여율(확정),1162774,1159197,0.003076,109,,,False
+patents,과제수행년도,1162774,1159214,0.003062,27,,,False
+patents,과제고유번호,1162774,1159214,0.003062,239538,,,False
+patents,(기관)세부과제번호,1162774,1159214,0.003062,157055,,,False
+patents,과제명-국문,1162774,1159214,0.003062,133196,,,False
+patents,prov_zip_id,1162774,1162774,0.0,1,,,False
+patents,prov_file,1162774,1162774,0.0,18,,,False
+patents,prov_sheet,1162774,1162774,0.0,1,,,False
+patents,prov_row,1162774,1162774,0.0,104070,,,False
+patents,prov_file_year,1162774,1162774,0.0,18,,,False
+patents,prov_crc32,1162774,1162774,0.0,17,,,False
+patents,prov_header_variant,1162774,1162774,0.0,1,,,False
+patents,prov_asset_type,1162774,1162774,0.0,1,,,False
+patents,year,1162774,1162774,0.0,18,,2023 | 2022 | 2024 | 2020 | 2021,False
+projects,과제수행연도,1166824,1166824,0.0,24,,2022 | 2021 | 2020 | 2023 | 2019,False
+projects,사업명,1166824,1166824,0.0,6188,,,False
+projects,사업구분,1166824,1069725,0.083216,4,,일반연구개발사업 | 인문사회연구개발사업 | 국방비밀연구개발사업 | 국방연구개발사업,False
+projects,부처명,1166824,1166824,0.0,58,,,False
+projects,신규계속구분코드,1166824,1006838,0.137112,2,,2 | 1,False
+projects,신규계속구분,1166824,1006838,0.137112,2,,계속 | 신규,False
+projects,이전(기관)연구개발과제번호,1166824,515201,0.558459,317221,,,False
+projects,이전과제고유번호,1166824,517943,0.556109,531606,,,False
+projects,내역사업명,1166824,717077,0.385445,14238,,,False
+projects,(기관)연구개발과제번호,1166824,1166780,3.8e-05,751534,,,False
+projects,과제고유번호,1166824,1166824,0.0,1244000,,,False
+projects,총괄주관(기관)연구개발과제번호,1166824,767495,0.342236,404641,,,False
+projects,총괄주관과제고유번호,1166824,839443,0.280574,788653,,,False
+projects,연구개발과제명-국문,1166824,1166824,0.0,588406,,,False
+projects,총연구기간-시작연월일,1166824,1165299,0.001307,4766,,,False
+projects,총연구기간-종료연월일,1166824,1165299,0.001307,5535,,,False
+projects,총괄주관/주관구분,1166824,815629,0.300984,2,,주관 | 협동,False
+projects,연구수행주체코드,1166824,1166824,0.0,8,,03 | 05 | 02 | 01 | 99,False
+projects,연구수행주체,1166824,1166824,0.0,7,,대학 | 중소기업 | 출연연구소 | 국공립연구소 | 기타,False
+projects,지역코드,1166824,1166824,0.0,19,,01 | 08 | 06 | 02 | 12,False
+projects,지역,1166824,1166824,0.0,19,,서울특별시 | 경기도 | 대전광역시 | 부산광역시 | 전라북도,False
+projects,기초자치단체코드,1166824,552063,0.526867,227,,,False
+projects,기초자치단체명,1166824,552063,0.526867,215,,,False
+projects,과학기술표준분류코드1-대,1166824,1008708,0.13551,75,,,False
+projects,과학기술표준분류1-대,1166824,1008708,0.13551,50,,,False
+projects,과학기술표준분류코드1-중,1166824,1008708,0.13551,836,,,False
+projects,과학기술표준분류1-중,1166824,1008708,0.13551,677,,,False
+projects,과학기술표준분류코드1-소,1166824,540712,0.536595,2951,,,False
+projects,과학기술표준분류1-소,1166824,540712,0.536595,2676,,,False
+projects,과학기술표준분류가중치1,1166824,957580,0.179328,57,,,False
+projects,과학기술표준분류코드2-대,1166824,311527,0.733013,52,,,False
+projects,과학기술표준분류2-대,1166824,311527,0.733013,39,,,False
+projects,과학기술표준분류코드2-중,1166824,311527,0.733013,625,,,False
+projects,과학기술표준분류2-중,1166824,311527,0.733013,499,,,False
+projects,과학기술표준분류코드2-소,1166824,248524,0.787008,2818,,,False
+projects,과학기술표준분류2-소,1166824,248524,0.787008,2638,,,False
+projects,과학기술표준분류가중치2,1166824,361892,0.689849,51,,,False
+projects,과학기술표준분류코드3-대,1166824,182356,0.843716,52,,,False
+projects,과학기술표준분류3-대,1166824,182356,0.843716,39,,,False
+projects,과학기술표준분류코드3-중,1166824,182356,0.843716,619,,,False
+projects,과학기술표준분류3-중,1166824,182356,0.843716,496,,,False
+projects,과학기술표준분류코드3-소,1166824,156134,0.866189,2783,,,False
+projects,과학기술표준분류3-소,1166824,156134,0.866189,2554,,,False
+projects,과학기술표준분류가중치3,1166824,244900,0.790114,35,,,False
+projects,중점과학기술분류코드-대,1166824,331426,0.715959,44,,,False
+projects,중점과학기술분류-대,1166824,331426,0.715959,11,,생명·보건의료 | 기타 | ICT·SW | 농림수산·식품 | 소재·나노,False
+projects,중점과학기술분류코드-중,1166824,331426,0.715959,122,,,False
+projects,중점과학기술분류-중,1166824,331426,0.715959,45,,,False
+projects,중점과학기술분류코드-소,1166824,331426,0.715959,122,,,False
+projects,중점과학기술분류-소,1166824,331426,0.715959,120,,,False
+projects,국가전략기술코드-전략기술,1166824,130125,0.888479,13,,149130000 | 149050000 | 149090000 | 149010000 | 149030000,False
+projects,국가전략기술-전략기술,1166824,130125,0.888479,13,,위의 국가전략기술 분류에 속하지 않는 기타 연구 | 첨단바이오 | 인공지능 | 반도체·디스플레이 | 첨단 모빌리티,False
+projects,국가전략기술코드-세부중점기술,1166824,130125,0.888479,51,,,False
+projects,국가전략기술-세부중점기술,1166824,130125,0.888479,52,,,False
+projects,적용분야코드1,1166824,936067,0.197765,31,,,False
+projects,적용분야1,1166824,936067,0.197765,31,,,False
+projects,적용분야가중치1,1166824,936067,0.197765,39,,,False
+projects,적용분야코드2,1166824,166845,0.857009,31,,,False
+projects,적용분야2,1166824,166845,0.857009,31,,,False
+projects,적용분야가중치2,1166824,218982,0.812326,43,,,False
+projects,적용분야코드3,1166824,71780,0.938483,31,,,False
+projects,적용분야3,1166824,71780,0.938483,31,,,False
+projects,적용분야가중치3,1166824,134463,0.884762,28,,,False
+projects,녹색기술분류코드,1166824,398537,0.658443,60,,,False
+projects,녹색기술분류,1166824,398537,0.658443,62,,,False
+projects,6T관련기술코드-대,1166824,1050269,0.099891,7,,020000 | 070000 | 010000 | 050000 | 030000,False
+projects,6T관련기술-대,1166824,1050269,0.099891,7,,BT(생명공학기술) | 위의 미래유망신기술(6T) 103개 세분류에 속하지 않는 기타 연구 | IT(정보기술) | ET(환경기술) | NT(나노기술),False
+projects,6T관련기술코드-중,1166824,1050269,0.099891,29,,,False
+projects,6T관련기술-중,1166824,1050269,0.099891,29,,,False
+projects,6T관련기술코드-소,1166824,1050269,0.099891,111,,,False
+projects,6T관련기술-소,1166824,1050269,0.099891,110,,,False
+projects,경제사회목적코드,1166824,1166824,0.0,14,,07 | 04 | 11 | 06 | 13,False
+projects,경제사회목적,1166824,1166824,0.0,26,,,False
+projects,(2014~2017)국가전략기술코드-대,1166824,194654,0.833176,6,,060000 | 020000 | 010000 | 040000 | 030000,False
+projects,(2014~2017)국가전략기술-대,1166824,194654,0.833176,6,,위의 국가전략기술에 속하지 않는 기타 연구 | 미래성장동력 확충 | ICT 융합 신산업 창출 분야 | 건강장수시대 구현 | 깨끗하고 편리한 환경 조성,False
+projects,(2014~2017)국가전략기술코드-중,1166824,194654,0.833176,21,,060000 | 020300 | 040100 | 010500 | 020100,False
+projects,(2014~2017)국가전략기술-중,1166824,194654,0.833176,21,,위의 국가전략기술에 속하지 않는 기타 연구 | 농림축산식품고부가가치화 | 난치성 질병 극복 | 주력 수출산업 고도화 | 미래에너지와 자원 확보 · 활용,False
+projects,(2014~2017)국가전략기술코드-소,1166824,194654,0.833176,122,,,False
+projects,(2014~2017)국가전략기술-소,1166824,194654,0.833176,122,,,False
+projects,요약문_연구목표,1166824,1037197,0.111094,,336.9,,False
+projects,요약문_연구내용,1166824,1038571,0.109916,,678.5,,False
+projects,요약문_기대효과,1166824,1032081,0.115478,,421.9,,False
+projects,요약문_한글키워드,1166824,1055266,0.095608,,34.2,,False
+projects,요약문_영문키워드,1166824,1017241,0.128197,,83.3,,False
+projects,당해연구기간-시작연월일,1166824,606890,0.479879,2424,,,False
+projects,당해연구기간-종료연월일,1166824,606890,0.479879,2669,,,False
+projects,대표전문기관,1166824,973612,0.165588,165,,,False
+projects,과제관리기관,1166824,973612,0.165588,427,,,False
+projects,과제수행기관명(정비),1166824,898213,0.230207,70093,,,False
+projects,과제수행기관사업자등록번호(정비),1166824,1166824,0.0,113,,,True
+projects,연구개발단계코드(변경),1166824,1166824,0.0,4,,01 | 03 | 02 | 04,False
+projects,연구개발단계(변경),1166824,1166824,0.0,4,,기초연구 | 개발연구 | 응용연구 | 기타,False
+projects,세부과제지원유형코드,1166824,490783,0.579386,3,,0101 | 0200 | 0102,False
+projects,세부과제지원유형명,1166824,490783,0.579386,3,,자유공모형 | 하향식 | 품목지정형,False
+projects,정부지원연구개발비(원),1166824,1166824,0.0,89858,,,False
+projects,인건비_현금,1166824,1166824,0.0,145123,,,False
+projects,인건비_현물,1166824,1166824,0.0,41174,,,False
+projects,직접비_현금,1166824,1166824,0.0,270605,,,False
+projects,직접비_현물,1166824,1166824,0.0,36885,,,False
+projects,간접비,1166824,1166824,0.0,102737,,,False
+projects,위탁연구개발비(원),1166824,1166824,0.0,7806,,,False
+projects,물건비,1166824,1166824,0.0,900,,,False
+projects,민간연구비_지방정부_현금,1166824,1166824,0.0,6201,,,False
+projects,민간연구비_지방정부_현물,1166824,1166824,0.0,270,,,False
+projects,민간연구비_대학_현금,1166824,1166824,0.0,2166,,,False
+projects,민간연구비_대학_현물,1166824,1166824,0.0,11509,,,False
+projects,민간연구비_대기업_현금,1166824,1166824,0.0,5753,,,False
+projects,민간연구비_대기업_현물,1166824,1166824,0.0,5859,,,False
+projects,민간연구비_중견기업_현금,1166824,1166824,0.0,4555,,,False
+projects,민간연구비_중견기업_현물,1166824,1166824,0.0,6525,,,False
+projects,민간연구비_중소기업_현금,1166824,1166824,0.0,32311,,,False
+projects,민간연구비_중소기업_현물,1166824,1166824,0.0,44473,,,False
+projects,민간연구비_기업_현금,1166824,1166824,0.0,35353,,,False
+projects,민간연구비_기업_현물,1166824,1166824,0.0,47392,,,False
+projects,민간연구비_기타_현금,1166824,1166824,0.0,2972,,,False
+projects,민간연구비_기타_현물,1166824,1166824,0.0,5943,,,False
+projects,민간연구비합계(원),1166824,1166824,0.0,62171,,,False
+projects,총연구비_현금,1166824,1166824,0.0,147021,,,False
+projects,총연구비_현물,1166824,1166824,0.0,54321,,,False
+projects,총연구비_합계(원),1166824,1166824,0.0,151170,,,False
+projects,공동연구여부_기업,1166824,949867,0.185938,2,,N | Y,False
+projects,공동연구여부_대학,1166824,949894,0.185915,2,,N | Y,False
+projects,공동연구여부_출연연,1166824,949894,0.185915,2,,N | Y,False
+projects,공동연구여부_외국,1166824,946219,0.189065,2,,N | Y,False
+projects,공동연구여부_기타,1166824,949894,0.185915,2,,N | Y,False
+projects,참여연구원_성별_남,1166824,1017317,0.128132,638,,,False
+projects,참여연구원_성별_여,1166824,1006822,0.137126,311,,,False
+projects,참여연구원_학위_박사,1166824,1012186,0.132529,399,,,False
+projects,참여연구원_학위_석사,1166824,1009772,0.134598,303,,,False
+projects,참여연구원_학위_학사이하,1166824,1010656,0.13384,477,,,False
+projects,참여연구원_전공_이학,1166824,1002394,0.140921,258,,,False
+projects,참여연구원_전공_공학,1166824,1010137,0.134285,563,,,False
+projects,참여연구원_전공_농학,1166824,996070,0.146341,139,,,False
+projects,참여연구원_전공_의학,1166824,996150,0.146272,226,,,False
+projects,참여연구원_전공_인문,1166824,996533,0.145944,209,,,False
+projects,참여연구원_전공_기타,1166824,996865,0.145659,292,,,False
+projects,연구책임자소속기관명(정비),1166824,1137865,0.024819,88884,,,False
+projects,연구책임자사업자번호(정비),1166824,1166824,0.0,109,,,True
+projects,연구책임자성별,1166824,1076535,0.07738,3,,남자 | 여자 | 기타,False
+projects,연구책임자전공,1166824,966305,0.17185,6,,공학 | 이학 | 의약보건학 | 농림수산학 | 인문사회학,False
+projects,연구책임자학위,1166824,966720,0.171495,3,,박사 | 학사이하 | 석사,False
+projects,prov_zip_id,1166824,1166824,0.0,1,,,False
+projects,prov_file,1166824,1166824,0.0,24,,,False
+projects,prov_sheet,1166824,1166824,0.0,1,,,False
+projects,prov_row,1166824,1166824,0.0,78223,,,False
+projects,prov_file_year,1166824,1166824,0.0,24,,,False
+projects,prov_crc32,1166824,1166824,0.0,24,,,False
+projects,prov_header_variant,1166824,1166824,0.0,3,,,False
+projects,prov_asset_type,1166824,1166824,0.0,1,,,False
+projects,year,1166824,1166824,0.0,24,,2022 | 2021 | 2020 | 2023 | 2019,False
+publications,성과발생년도,1191094,1191094,0.0,19,,2022 | 2021 | 2023 | 2020 | 2018,False
+publications,성과발생부처,1191094,1189485,0.001351,52,,,False
+publications,성과사업ID,1191094,1190012,0.000908,3891,,,False
+publications,성과사업명,1191094,1190012,0.000908,3306,,,False
+publications,세부성과관리번호,1191094,1189504,0.001335,1158101,,,False
+publications,NTIS_성과ID,1191094,1190012,0.000908,1077524,,,False
+publications,KISTEP_성과ID,1191094,72445,0.939178,74183,,,False
+publications,검증결과,1191094,1190012,0.000908,1,,성공,False
+publications,검증내역,1191094,680819,0.428409,37435,,,False
+publications,SCI여부(입력시),1191094,325362,0.726838,4,,SCI논문 | SCI | 비SCI논문 | 비SCI,False
+publications,학술지명,1191094,1190012,0.000908,19706,,,False
+publications,논문명,1191094,1190012,0.000908,633916,,,False
+publications,ISBN,1191094,72949,0.938755,796,,,False
+publications,P-ISSN,1191094,800824,0.327657,9769,,,False
+publications,E-ISSN,1191094,602613,0.494068,7242,,,False
+publications,주저자명,1191094,1188094,0.002519,280143,,,True
+publications,권(volume),1191094,1187185,0.003282,28258,,,False
+publications,호(issue),1191094,647860,0.45608,1180,,,False
+publications,시작페이지,1191094,898090,0.245996,42079,,,False
+publications,논문번호,1191094,494207,0.585081,88372,,,False
+publications,DOI/url,1191094,735089,0.382846,390977,,,False
+publications,기여율(확정),1191094,1190012,0.000908,240,,,False
+publications,과제수행년도,1191094,1190012,0.000908,25,,2022 | 2023 | 2021 | 2019 | 2020,False
+publications,과제고유번호,1191094,1190012,0.000908,258878,,,False
+publications,(기관)세부과제번호,1191094,1190012,0.000908,168631,,,False
+publications,과제명-국문,1191094,1190012,0.000908,132334,,,False
+publications,prov_zip_id,1191094,1191094,0.0,1,,,False
+publications,prov_file,1191094,1191094,0.0,18,,,False
+publications,prov_sheet,1191094,1191094,0.0,1,,,False
+publications,prov_row,1191094,1191094,0.0,99426,,,False
+publications,prov_file_year,1191094,1191094,0.0,18,,,False
+publications,prov_crc32,1191094,1191094,0.0,17,,,False
+publications,prov_header_variant,1191094,1191094,0.0,1,,,False
+publications,prov_asset_type,1191094,1191094,0.0,1,,,False
+publications,(종료시)성과사업년도,1191094,527,0.999558,5,,2023 | 2022 | 2021 | 2020 | 2019,False
+publications,(종료시)성과사업부처,1191094,527,0.999558,16,,산업통상자원부 | 농촌진흥청 | 과학기술정보통신부 | 농림축산식품부 | 환경부,False
+publications,year,1191094,1191094,0.0,18,,2022 | 2021 | 2023 | 2020 | 2018,False
+research_assets,성과발생년도,2958061,2958050,4e-06,16,,2010 | 2019 | 2013 | 2014 | 2017,False
+research_assets,과제수행년도,2958061,2958050,4e-06,25,,2009 | 2015 | 2011 | 2017 | 2007,False
+research_assets,과제고유번호,2958061,2958050,4e-06,234231,,,False
+research_assets,기술요약정보_등록번호,2958061,11837,0.995998,,11.0,,False
+research_assets,기술명_국문,2958061,61305,0.979275,54018,,,False
+research_assets,기술명_영문,2958061,5668,0.998084,5538,,,False
+research_assets,기술정의,2958061,61261,0.97929,57549,,,False
+research_assets,기술내용_및_특장점,2958061,61261,0.97929,,658.6,,False
+research_assets,적용분야,2958061,106629,0.963953,65383,,,False
+research_assets,키워드_국문,2958061,57372,0.980605,,23.1,,False
+research_assets,키워드_영문,2958061,57372,0.980605,,23.1,,False
+research_assets,적용제품_예,2958061,0,1.0,0,,,False
+research_assets,기술완성도,2958061,61305,0.979275,8,,103 | 101 | 102 | 124 | 104,False
+research_assets,추가기술 개발필요여부,2958061,61305,0.979275,2,,Y | N,False
+research_assets,prov_zip_id,2958061,2958061,0.0,1,,,False
+research_assets,prov_file,2958061,2958061,0.0,15,,,False
+research_assets,prov_sheet,2958061,2958061,0.0,9,,,False
+research_assets,prov_row,2958061,2958061,0.0,379377,,,False
+research_assets,prov_file_year,2958061,2958061,0.0,16,,,False
+research_assets,prov_crc32,2958061,2958061,0.0,16,,,False
+research_assets,prov_header_variant,2958061,2958061,0.0,1,,,False
+research_assets,prov_asset_type,2958061,2958061,0.0,9,,,False
+research_assets,성과발생년도_1,2958061,226274,0.923506,1,,2010,False
+research_assets,생명정보명,2958061,472509,0.840264,921,,,False
+research_assets,생명정보형태,2958061,472147,0.840386,42,,,False
+research_assets,생명정보대분류명,2958061,472509,0.840264,16,,Transcriptome | Simple Sequencing | Other Type | Genome (Assembled Genome Sequence) | 이미지,False
+research_assets,생명정보소분류명,2958061,472509,0.840264,30,,,False
+research_assets,등록필증번호,2958061,472509,0.840264,475774,,,False
+research_assets,외부등록번호,2958061,194849,0.934129,187964,,,False
+research_assets,등록기관명,2958061,472509,0.840264,158,,,False
+research_assets,등록자명,2958061,472509,0.840264,397,,,False
+research_assets,키워드,2958061,1861019,0.370865,,11.8,,False
+research_assets,등록필증부여일,2958061,472509,0.840264,458,,,False
+research_assets,생물자원명,2958061,1529462,0.482951,331397,,,False
+research_assets,생물자원분류명,2958061,1529462,0.482951,22,,식물유래유전체 | 식물유전체 | 숙주내 플라스미드 | 진핵생물 DNA | 세균,False
+research_assets,기탁번호,2958061,2123503,0.28213,1536471,,,False
+research_assets,생물자원번호,2958061,1529462,0.482951,1520462,,,False
+research_assets,기탁필증부여일,2958061,2123503,0.28213,936,,,False
+research_assets,기탁기관명,2958061,2123503,0.28213,193,,,False
+research_assets,기탁자명,2958061,2123503,0.28213,443,,,True
+research_assets,소프트웨어명,2958061,49882,0.983137,49488,,,False
+research_assets,소프트웨어등록번호,2958061,49882,0.983137,52050,,,False
+research_assets,등록일,2958061,49882,0.983137,3477,,,False
+research_assets,소프트웨어종류코드,2958061,26404,0.991074,158,,,False
+research_assets,소프트웨어특징,2958061,49882,0.983137,49544,,,False
+research_assets,창작참여자,2958061,39249,0.986732,30585,,,True
+research_assets,저작자,2958061,46908,0.984142,3549,,,True
+research_assets,소프트웨어개요,2958061,3647,0.998767,3595,,,False
+research_assets,개발목표,2958061,3647,0.998767,,211.6,,False
+research_assets,개발기간시작일자,2958061,3647,0.998767,709,,,False
+research_assets,개발기간종료일자,2958061,3647,0.998767,978,,,False
+research_assets,소요공수,2958061,3647,0.998767,75,,,False
+research_assets,적용표준,2958061,3647,0.998767,1606,,,False
+research_assets,인증현황,2958061,38,0.999987,21,,인증명 | V&V | 시험 성적서 | GS인증 1등급 | 저작권 등록증,False
+research_assets,소프트웨어종류,2958061,23478,0.992063,81,,,False
+research_assets,인증명,2958061,237,0.99992,54,,,False
+research_assets,획득년도,2958061,237,0.99992,8,,2024 | 2023 | 2021 | 2022 | 2020,False
+research_assets,인증기관명,2958061,237,0.99992,34,,,False
+research_assets,인증등록번호,2958061,237,0.99992,236,,,False
+research_assets,인증등록일자,2958061,237,0.99992,148,,,False
+research_assets,인증내용요약,2958061,0,1.0,,,,False
+research_assets,신품종출원_등록구분,2958061,1066,0.99964,2,,등록 | 출원,False
+research_assets,신품종의 명칭,2958061,1066,0.99964,928,,,False
+research_assets,신품종출원_등록국가,2958061,1066,0.99964,6,,대한민국 | 일본 | 말레이지아 | 우즈베키스탄 | 스페인,False
+research_assets,신품종출원번호,2958061,1066,0.99964,981,,,False
+research_assets,신품종등록번호,2958061,737,0.999751,663,,,False
+research_assets,신품종출원일자,2958061,1066,0.99964,521,,,False
+research_assets,신품종등록일자,2958061,720,0.999757,270,,,False
+research_assets,신품종분양여부,2958061,1066,0.99964,2,,Y | N,False
+research_assets,신품종출원인,2958061,80,0.999973,72,,,False
+research_assets,신품종출원인_사업자등록번호,2958061,79,0.999973,43,,,True
+research_assets,신품종등록인,2958061,0,1.0,0,,,False
+research_assets,신품종등록인_사업자등록번호,2958061,0,1.0,0,,,True
+research_assets,신품종공개일자,2958061,1065,0.99964,146,,,False
+research_assets,신품종특성(주요특성),2958061,441,0.999851,443,,,False
+research_assets,신품종_식물체 주요_형태적_특성,2958061,232,0.999922,231,,,False
+research_assets,신품종 해외출원여부,2958061,1066,0.99964,2,,국내출원 | 일반해외출원,False
+research_assets,신품종 기탁인,2958061,1,1.0,1,,구자환,False
+research_assets,신품종 기탁인 사업자등록번호,2958061,1,1.0,1,,,True
+research_assets,신품종기탁_기탁번호,2958061,1066,0.99964,1090,,,False
+research_assets,신품종기탁_기탁일,2958061,1066,0.99964,197,,,False
+research_assets,보고서 등록번호,2958061,166593,0.943682,150827,,,False
+research_assets,보고서제목,2958061,166593,0.943682,146673,,,False
+research_assets,발행기관명,2958061,166593,0.943682,20104,,,False
+research_assets,발행국가,2958061,166170,0.943825,1,,대한민국,False
+research_assets,발행년월,2958061,166593,0.943682,186,,,False
+research_assets,사용언어,2958061,164698,0.944322,2,,Korean | English,False
+research_assets,한글키워드,2958061,117549,0.960261,,34.5,,False
+research_assets,영문키워드,2958061,92902,0.968594,,84.9,,False
+research_assets,과제관리(전문)기관명,2958061,130386,0.955922,264,,,False
+research_assets,연구시설·장비명_국문,2958061,77425,0.973826,55710,,,False
+research_assets,연구시설·장비명_영문,2958061,77424,0.973826,60508,,,False
+research_assets,사진파일_표시명,2958061,77333,0.973857,70514,,,False
+research_assets,사진파일_경로명,2958061,77333,0.973857,195,,,False
+research_assets,사진파일_저장명,2958061,77332,0.973857,72757,,,False
+research_assets,시설·장비표준분류,2958061,77015,0.973964,507,,,False
+research_assets,시설·장비분류,2958061,77425,0.973826,5,,구매장비 | 개발장비 | 연구시설 | 임차장비 | 대형시설,False
+research_assets,주시설·장비와 부대시설·장비 보조장치의 구분,2958061,77425,0.973826,3,,주시설장비 | 보조장치 | 부대시설장비,False
+research_assets,주시설·장비등록번호,2958061,7218,0.99756,3491,,,False
+research_assets,제작사,2958061,77017,0.973964,16032,,,False
+research_assets,제작국가,2958061,77017,0.973964,60,,,False
+research_assets,모델,2958061,77015,0.973964,34588,,,False
+research_assets,취득방법,2958061,77425,0.973826,7,,구매 | 제작 | 시제품 | 시작품 | 리스,False
+research_assets,취득일자,2958061,77425,0.973826,4804,,,False
+research_assets,개발구축시작일자,2958061,5783,0.998045,1913,,,False
+research_assets,개발구축종료일자,2958061,5792,0.998042,2228,,,False
+research_assets,취득금액,2958061,77425,0.973826,33259,,,False
+research_assets,재원구분,2958061,77425,0.973826,2,,RD | 비RD,False
+research_assets,과제비중,2958061,77389,0.973838,102,,,False
+research_assets,활용용도,2958061,77004,0.973968,7,,시험 | 분석 | 계측 | 생산 | 기타,False
+research_assets,활용범위,2958061,77336,0.973856,3,,공동활용허용가능 | 단독활용만 가능 | 공동활용서비스가능,False
+research_assets,단독활용사유,2958061,28981,0.990203,9,,"특수목적용 시설장비로서 반드시 자체 특화된 연구에만 전용되는 시설장비 | 자체 수요가 많아 내부 활용도가 매우 높은 시설장비 | 기타 단독사유 | 상시 모니터링 및 계측용으로 연중 실시간 또는 지속적으로 활용되는 시설장비 | 시작품, 시제품 수준으로 시험운영 중이거나 요소 부품 및 기술을 개발 중인 시설장비",False
+research_assets,활용상태,2958061,77425,0.973826,4,,활용 | 불용 | 저활용 | 유휴,False
+research_assets,고정자산관리번호,2958061,77402,0.973834,76992,,,False
+research_assets,국가연구시설장비등록번호,2958061,73370,0.975197,71457,,,False
+research_assets,등록일자,2958061,77425,0.973826,4524,,,False
+research_assets,취득_기관명,2958061,77425,0.973826,5168,,,False
+research_assets,취득_기관유형,2958061,77425,0.973826,17,,민간기업 | 정부출연 연구기관 | 4년제 사립대학 | 기타 | 기타공공기관,False
+research_assets,취득_기관주소,2958061,77425,0.973826,5328,,,False
+research_assets,설치_주소,2958061,77329,0.973858,44333,,,False
+research_assets,설치_기관명,2958061,77017,0.973964,15177,,,False
+research_assets,설치_동/건물명,2958061,77017,0.973964,15177,,,False
+research_assets,설치_층,2958061,68248,0.976928,620,,,False
+research_assets,특징,2958061,74171,0.974926,69133,,,False
+research_assets,구성및성능,2958061,72733,0.975412,68269,,,False
+research_assets,연구장비심의번호,2958061,19987,0.993243,16036,,,False
+research_assets,표준명,2958061,5766,0.998051,3681,,,False
+research_assets,제안자,2958061,3218,0.998912,1105,,,True
+research_assets,제안기관,2958061,3606,0.998781,644,,,False
+research_assets,표준화기구명,2958061,3606,0.998781,13,,한국정보통신기술협회 | ITU-T | ISO | IEEE | 3GPP,False
+research_assets,기타표준화기구명,2958061,3186,0.998923,33,,,False
+research_assets,표준성과구분,2958061,5767,0.99805,4,,"참조표준 | 성문표준(ICT표준,국제) | 성문표준(ICT표준,국내) | 성문표준(산업융합표준,국제) | 성문표준(산업융합표준,국내)",False
+research_assets,제정개정여부,2958061,5767,0.99805,2,,표준제정 | 표준개정,False
+research_assets,표준분야명,2958061,2161,0.999269,11,,재료분야 | 환경분야 | 전기ㆍ전자분야 | 보건·의료분야 | 기계분야,False
+research_assets,화합물명,2958061,594041,0.799179,597769,,,False
+research_assets,분자식,2958061,594040,0.799179,107041,,,False
+research_assets,분자량,2958061,594041,0.799179,31475,,,False
+research_assets,작용점,2958061,0,1.0,0,,,False
+research_assets,year,2958061,2958061,0.0,16,,2010 | 2019 | 2013 | 2014 | 2017,False
+technology_fees,성과발생년도,83840,83840,0.0,10,,2023 | 2024 | 2020 | 2018 | 2017,False
+technology_fees,성과발생부처,83840,82454,0.016531,30,,,False
+technology_fees,성과사업ID,83840,83770,0.000835,1403,,,False
+technology_fees,성과사업명,83840,83770,0.000835,1309,,,False
+technology_fees,세부성과관리번호,83840,83770,0.000835,79065,,,False
+technology_fees,NTIS_성과ID,83840,83770,0.000835,83841,,,False
+technology_fees,KISTEP_성과ID,83840,8945,0.893309,9024,,,False
+technology_fees,검증결과,83840,0,1.0,0,,,False
+technology_fees,검증내역,83840,0,1.0,0,,,False
+technology_fees,기술실시계약명,83840,83770,0.000835,59601,,,False
+technology_fees,최초기술실시계약년도,83840,83770,0.000835,23,,2020 | 2018 | 2017 | 2016 | 2019,False
+technology_fees,기술료실시대상국가코드,83840,83770,0.000835,52,,,False
+technology_fees,기술료실시대상국가,83840,83770,0.000835,53,,,False
+technology_fees,당해연도 기술료(원),83840,83770,0.000835,41809,,,False
+technology_fees,정부납부 기술료(원),83840,17795,0.78775,9290,,,False
+technology_fees,정부납부기술료여부,83840,73796,0.1198,2,,N | Y,False
+technology_fees,납부방식코드,83840,83763,0.000918,6,,01 | 02 | 04 | 03 | 05,False
+technology_fees,납부방식,83840,83763,0.000918,6,,정액(출연정률)기술료 | 정액(지정)기술료 | 경상(매출정률)기술료 | 경상(착수)기술료 | 혼합(정액+경상)기술료,False
+technology_fees,연구개발성과소유기관코드,83840,83770,0.000835,5,,01 | 02 | 03 | 04 | 05,False
+technology_fees,연구개발성과소유기관명,83840,83770,0.000835,5,,영리법인 | 비영리법인(대학/출연연) | 정부(공무원직무발명) | 공동소유(영리법인 비영리법인) | 지자체,False
+technology_fees,실시방식코드,83840,83446,0.004699,3,,01 | 02 | 03,False
+technology_fees,실시방식명,83840,83442,0.004747,2,,직접(자가)실시 | 제3자실시,False
+technology_fees,과제수행년도,83840,83770,0.000835,25,,2017 | 2019 | 2016 | 2020 | 2015,False
+technology_fees,과제고유번호,83840,83770,0.000835,42539,,,False
+technology_fees,(기관)세부과제번호,83840,83770,0.000835,39525,,,False
+technology_fees,과제명-국문,83840,83770,0.000835,38580,,,False
+technology_fees,prov_zip_id,83840,83840,0.0,1,,,False
+technology_fees,prov_file,83840,83840,0.0,9,,,False
+technology_fees,prov_sheet,83840,83840,0.0,1,,,False
+technology_fees,prov_row,83840,83840,0.0,12083,,,False
+technology_fees,prov_file_year,83840,83840,0.0,9,,,False
+technology_fees,prov_crc32,83840,83840,0.0,9,,,False
+technology_fees,prov_header_variant,83840,83840,0.0,1,,,False
+technology_fees,prov_asset_type,83840,83840,0.0,1,,,False
+technology_fees,(종료시)성과사업년도,83840,1316,0.984303,12,,2020 | 2019 | 2022 | 2021 | 2018,False
+technology_fees,(종료시)성과사업부처,83840,1316,0.984303,12,,산업통상자원부 | 중소벤처기업부 | 국토교통부 | 농촌진흥청 | 환경부,False
+technology_fees,year,83840,83840,0.0,9,,2023 | 2024 | 2020 | 2018 | 2017,False

@@ -1,0 +1,14 @@
+{
+  "patent_linkage_summary": [
+    {
+      "application_numbers_linked_to_multiple_projects": 142761,
+      "distinct_application_numbers": 564938,
+      "patent_rows": 1162774,
+      "min_outcome_year": 2007,
+      "max_outcome_year": 2024,
+      "min_project_year": 1997,
+      "max_project_year": 2024
+    }
+  ],
+  "labor_overlap_written": true
+}

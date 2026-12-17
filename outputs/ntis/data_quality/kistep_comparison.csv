@@ -1,0 +1,11 @@
+﻿year,scope,metric,kistep_value,observed_value,observed_minus_kistep,unit,kistep_note
+2022,ALL,projects,76052,76052,0,count,KISTEP 2023 조사분석 1-2 전체 세부과제
+2023,ALL,projects,71804,71804,0,count,KISTEP 2023 조사분석 1-2 전체 세부과제
+2022,농림축산식품부,projects,1624,1624,0,count,KISTEP 2023 조사분석 1-2
+2022,농림축산식품부,gov_eok,2662,2662.1,0.1,억원,KISTEP 2023 조사분석 1-2 집행액
+2023,농림축산식품부,projects,1347,1347,0,count,KISTEP 2023 조사분석 1-2
+2023,농림축산식품부,gov_eok,2535,2535.3,0.3,억원,KISTEP 2023 조사분석 1-2 집행액
+2022,농촌진흥청,projects,4676,4676,0,count,KISTEP 2023 조사분석 1-2
+2022,농촌진흥청,gov_eok,8124,8123.6,-0.4,억원,KISTEP 2023 조사분석 1-2 집행액
+2023,농촌진흥청,projects,1567,1567,0,count,KISTEP 2023 조사분석 1-2
+2023,농촌진흥청,gov_eok,8777,8777.3,0.3,억원,KISTEP 2023 조사분석 1-2 집행액

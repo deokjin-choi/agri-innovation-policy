@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-14T09:03:31Z",
+  "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.4.1.1)]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "disk_total_gb": 994.6,
+  "disk_free_gb": 844.2,
+  "venv": "/Users/gisadomars/Research/agri-innovation-policy/.venv/bin/python",
+  "note": "원본 ZIP은 수정하지 않는다. Parquet·DuckDB·마트는 gitignore."
+}

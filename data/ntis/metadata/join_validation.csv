@@ -1,0 +1,9 @@
+﻿dataset,scope,n_rows,matched_project_id_any_year,matched_project_id_and_year,match_rate_any_year,match_rate_same_year
+participants,all,366160,366160,366160,1.0,1.0
+patents,all_outcome_rows,1162774,1159129,1159129,0.9969,0.9969
+publications,all_outcome_rows,1191094,1189932,1189932,0.999,0.999
+technology_fees,all_outcome_rows,83840,83656,83656,0.9978,0.9978
+commercialization,all_outcome_rows,264920,264459,264459,0.9983,0.9983
+human_resources,all_outcome_rows,32691,32689,32689,0.9999,0.9999
+research_assets,all_outcome_rows,2958061,2943913,2943913,0.9952,0.9952
+funding_inflation_check,2024_projects_joined_to_patents_on_id_and_year,,262175.5,387994.5,,
