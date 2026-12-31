@@ -159,8 +159,6 @@
 - **수단 키워드:** 기계화, 자동화, 로봇 등이 과제 문장에 나타나는 경우. 해당 기술수단이 노동절감을 목적으로 한다고 가정하지 않는다.
 - **공식 분류:** 농업기계 버킷에 속하거나 소분류에 자동화·로봇·생산 기계가 포함된 경우.
 
-![노동절감형 후보 집합별 정부연구비](../../outputs/ntis/agriculture_eda/figures/14_labor_saving_sets.png)
-
 ![농업기계화·자동화 및 노동절감 후보](../../outputs/ntis/agriculture_eda/figures/13_mechanization_investment.png)
 
 2024년 합집합 농업 R&D 정부연구비 10,983억 원을 기준으로 비교하면 다음과 같다.
