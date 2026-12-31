@@ -97,7 +97,7 @@ flowchart TB
 | `analysis/` | Classification and empirical scripts/notebooks |
 | `references/` | RP, policy docs, and other non-academic materials |
 | `scripts/ntis/` | NTIS bulk inventory, Parquet build, exploratory analysis |
-| `docs/ntis/` | Data dictionary, population rules, EDA report |
+| `docs/ntis/` | Data dictionary, population rules, EDA report, simple EDA report |
 | `outputs/ntis/` | Aggregate tables, figures, local dashboard |
 
-NTIS 조사·분석 배포본을 Parquet과 DuckDB로 만드는 방법과 탐색 결과의 위치는 [`docs/ntis/RUNBOOK.md`](docs/ntis/RUNBOOK.md)에 있다. 원본 ZIP, Parquet, DuckDB는 git에 올리지 않는다.
+NTIS 조사·분석 배포본을 Parquet과 DuckDB로 만드는 방법과 탐색 결과의 위치는 [`docs/ntis/RUNBOOK.md`](docs/ntis/RUNBOOK.md)에 있다. 읽기 쉬운 탐색 요약은 [`docs/ntis/agriculture_eda_simple_report.md`](docs/ntis/agriculture_eda_simple_report.md)이다. 원본 ZIP, Parquet, DuckDB는 git에 올리지 않는다.

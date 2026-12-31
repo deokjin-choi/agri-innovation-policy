@@ -26,6 +26,6 @@ python3 -m venv .venv
 
 처리 상태는 `data/ntis/metadata/processing_manifest.json`, 실패는 `processing_errors.csv`, 파일별 시간은 `data/ntis/logs/ingest.jsonl`이다.
 
-분석 표는 `outputs/ntis/agriculture_eda/tables/`, 그림은 `figures/`, 브라우저용 대시보드는 `dashboards/index.html`이다. 보고서는 `docs/ntis/agriculture_innovation_eda_report.md`이다.
+분석 표는 `outputs/ntis/agriculture_eda/tables/`, 그림은 `figures/`, 브라우저용 대시보드는 `dashboards/index.html`이다. 보고서는 `docs/ntis/agriculture_innovation_eda_report.md`이고, 요약본은 `docs/ntis/agriculture_eda_simple_report.md`이다.
 
 대시보드 연도 선택과 그림은 집계표만 사용한다.
